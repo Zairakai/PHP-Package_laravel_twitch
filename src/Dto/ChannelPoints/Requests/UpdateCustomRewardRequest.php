@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for updating a custom channel point reward.
  *
- * All fields are optional — only provided fields will be updated.
+ * All fields are optional - only provided fields will be updated.
  *
  * @see https://dev.twitch.tv/docs/api/reference/#update-custom-reward
  */

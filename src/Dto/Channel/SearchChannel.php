@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a channel returned by the search channels endpoint.
  *
- * Note: this DTO differs from Channel (getChannel) — it includes live status fields.
+ * Note: this DTO differs from Channel (getChannel) - it includes live status fields.
  *
  * @see https://dev.twitch.tv/docs/api/reference/#search-channels
  */

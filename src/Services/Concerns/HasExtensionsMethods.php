@@ -19,7 +19,7 @@ trait HasExtensionsMethods
      *
      * Requires: signed JWT from an Extension
      *
-     * @param int $delay Seconds before the previous secret expires (300–900)
+     * @param int $delay Seconds before the previous secret expires (300-900)
      *
      * @return array<string, mixed>
      */

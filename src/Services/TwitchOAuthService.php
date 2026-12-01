@@ -10,6 +10,10 @@ use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 use Zairakai\LaravelTwitch\Exceptions\TwitchApiException;
 
+/**
+ * The OAuth 2.0 flow of Twitch: the authorization URL, the exchange of the code for the tokens, the refresh, the validation and the
+ * revocation of a token. A call that fails is a `TwitchApiException`.
+ */
 class TwitchOAuthService
 {
     protected Client $client;

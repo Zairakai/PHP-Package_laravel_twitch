@@ -20,6 +20,10 @@ use Zairakai\LaravelTwitch\Models\TwitchUser;
 use Zairakai\LaravelTwitch\Services\TwitchApiService;
 use Zairakai\LaravelTwitch\Services\TwitchOAuthService;
 
+/**
+ * The routes of the package: `redirect()` sends the user to Twitch with a state kept in the session, `callback()` checks the state,
+ * exchanges the code for the tokens and stores the user, and `webhook()` receives the EventSub notifications of Twitch.
+ */
 class TwitchAuthController
 {
     public function __construct(

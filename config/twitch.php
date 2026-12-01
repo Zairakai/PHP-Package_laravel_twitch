@@ -40,7 +40,7 @@ return [
         // Identity
         'user:read:email',
 
-        // Chat — required for bot messaging
+        // Chat - required for bot messaging
         'user:write:chat',
         'user:bot',
         'channel:bot',
@@ -48,7 +48,7 @@ return [
         'user:read:emotes',
         'user:read:subscriptions',
 
-        // Moderation — required for ban/timeout/warn/mod management
+        // Moderation - required for ban/timeout/warn/mod management
         'moderation:read',
         'moderator:manage:banned_users',
         'moderator:manage:chat_messages',
