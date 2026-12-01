@@ -17,7 +17,7 @@ $baseConfig = require dirname(__DIR__, 2) . '/vendor/zairakai/laravel-dev-tools/
  * ── Cyclomatic complexity ─────────────────────────────────────────────────────
  *
  * API service classes and the OAuth controller accumulate complexity through
- * branching on HTTP responses, query parameters, and optional request fields —
+ * branching on HTTP responses, query parameters, and optional request fields -
  * refactoring would produce dozens of tiny private methods with no readability
  * gain. These exclusions are intentional and bounded.
  */
@@ -49,7 +49,7 @@ $baseConfig['config'][MethodCyclomaticComplexityIsHigh::class] = [
  *
  * This package wraps the Twitch Helix API. Methods like setShieldMode(),
  * setExtensionConfigurationSegment(), and setAccessToken() are HTTP endpoint
- * wrappers or service configuration — not POJO setters violating DI principles.
+ * wrappers or service configuration - not POJO setters violating DI principles.
  * The Laravel preset allows `set*Attribute` for Eloquent; we also allow the
  * broader `set*` pattern for this HTTP client context.
  */
@@ -62,10 +62,10 @@ $baseConfig['config'][ForbiddenSetterSniff::class] = [
 ];
 
 /*
- * ── ReturnAssignmentFixer — PHPStan conflict ─────────────────────────────────
+ * ── ReturnAssignmentFixer - PHPStan conflict ─────────────────────────────────
  *
  * PHPStan requires `@var DataCollection<int, T> $var` annotations on named
- * variables before `return` statements — the named variable is the annotation
+ * variables before `return` statements - the named variable is the annotation
  * target. ReturnAssignmentFixer would inline these returns and break the
  * PHPStan type narrowing. Removing this fixer is necessary for max-level
  * PHPStan compliance.
@@ -74,7 +74,7 @@ $baseConfig['remove'] = [
     ...($baseConfig['remove'] ?? []),
     ReturnAssignmentFixer::class,
     /*
-     * ── InlineDocCommentDeclarationSniff — PHPStan conflict ───────────────────
+     * ── InlineDocCommentDeclarationSniff - PHPStan conflict ───────────────────
      *
      * PHPStan uses `/** @var type *\/` (without $varName) to narrow return types
      * from opaque expressions like Cache::remember() and json_decode().
@@ -85,7 +85,7 @@ $baseConfig['remove'] = [
 ];
 
 /*
- * ── Line length — Rector conflict ────────────────────────────────────────────
+ * ── Line length - Rector conflict ────────────────────────────────────────────
  *
  * Rector's RenameParamToMatchTypeRector generates parameter names that match
  * the full type name (e.g. $updateConduitShardRequest). Combined with the
