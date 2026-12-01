@@ -45,7 +45,7 @@ final class TwitchApiServiceMethodsTest extends TestCase
         $twitchApiService = $this->makeService($mockHandler);
         $twitchApiService->getGame('33214');
 
-        // Second call uses cache — mock has no more responses, so a real call would throw
+        // Second call uses cache - mock has no more responses, so a real call would throw
         $cached = $twitchApiService->getGame('33214');
 
         self::assertNotNull($cached);
