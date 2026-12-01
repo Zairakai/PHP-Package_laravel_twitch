@@ -39,6 +39,11 @@ use Zairakai\LaravelTwitch\Services\Concerns\HasStreamMethods;
 use Zairakai\LaravelTwitch\Services\Concerns\HasTeamsMethods;
 use Zairakai\LaravelTwitch\Services\Concerns\HasUserMethods;
 
+/**
+ * The client of the Twitch Helix API. Its methods are in the traits `Has*Methods`, one for each part of the API, and every answer is a typed
+ * DTO. A call that needs a user token uses the one given with `setAccessToken()`; the others use the app token, which is cached for an hour.
+ * A call that fails is a `TwitchApiException`.
+ */
 class TwitchApiService
 {
     use HasAdsMethods;

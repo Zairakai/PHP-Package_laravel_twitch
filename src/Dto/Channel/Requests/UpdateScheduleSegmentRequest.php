@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for updating a segment in a broadcaster's streaming schedule.
  *
- * All fields are optional — send only the ones you want to change.
+ * All fields are optional - send only the ones you want to change.
  *
  * @see https://dev.twitch.tv/docs/api/reference/#update-channel-stream-schedule-segment
  */

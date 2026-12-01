@@ -12,7 +12,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * Request DTO for updating AutoMod settings.
  *
  * Use either overall_level OR individual category levels, not both.
- * All fields are optional — only provided fields will be updated.
+ * All fields are optional - only provided fields will be updated.
  *
  * @see https://dev.twitch.tv/docs/api/reference/#update-automod-settings
  */

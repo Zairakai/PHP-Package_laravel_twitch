@@ -11,6 +11,10 @@ use Zairakai\LaravelTwitch\Console\ValidateTokensCommand;
 use Zairakai\LaravelTwitch\Services\TwitchApiService;
 use Zairakai\LaravelTwitch\Services\TwitchOAuthService;
 
+/**
+ * Registers the package: the config and the translations, the migrations (loaded unless `twitch.database.load_migrations` is off), the
+ * routes, the commands `twitch:encrypt-tokens`, `twitch:lang` and `twitch:validate-tokens`, and the two services as singletons.
+ */
 class TwitchServiceProvider extends ServiceProvider
 {
     /**

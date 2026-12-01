@@ -12,7 +12,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for updating Guest Star channel settings.
  *
- * All fields are optional — only non-null fields are sent to the API.
+ * All fields are optional - only non-null fields are sent to the API.
  *
  * @see https://dev.twitch.tv/docs/api/reference/#update-channel-guest-star-settings
  */

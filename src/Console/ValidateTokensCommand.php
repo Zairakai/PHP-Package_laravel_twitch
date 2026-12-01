@@ -25,6 +25,10 @@ final class ValidateTokensCommand extends Command
 
     protected $signature = 'twitch:validate-tokens';
 
+    /**
+     * Checks the access token of each stored user with Twitch, refreshes the ones that are no longer valid, and prints how many were valid,
+     * refreshed, invalid and not checked (when Twitch or the network failed). It returns a success.
+     */
     public function handle(TwitchOAuthService $twitchOAuthService): int
     {
         $counts = [
