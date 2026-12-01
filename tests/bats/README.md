@@ -1,4 +1,4 @@
-# BATS Tests — laravel-twitch
+# BATS Tests - laravel-twitch
 
 This directory contains BATS (Bash Automated Testing System) tests for validating the package structure and tooling integration.
 
@@ -18,19 +18,19 @@ tests/bats/
 
 ## Test Coverage
 
-### Unit — `package-structure.bats` (36 tests)
+### Unit - `package-structure.bats` (36 tests)
 
 Validates package metadata, source files (services, facades, controller, model), the translations (every
 language has every key), the migration, the service provider and the config,
 config/migrations, tests directory, and CI/tooling config files.
 
-### Unit — `twitch-watch.bats` (5 tests)
+### Unit - `twitch-watch.bats` (5 tests)
 
 Structure only: the script `.gitlab/scripts/twitch-watch.php` and its syntax, the `twitch:watch` job, the exclusions
 of `deps:update` and `deps:audit`, and the export-ignore of `.gitlab`. What the script does is tested by PHPUnit
 (`tests/Feature/TwitchWatchScriptTest.php`).
 
-### Integration — `composer-scripts.bats` (9 tests)
+### Integration - `composer-scripts.bats` (9 tests)
 
 Validates that composer scripts are defined, dev-tools are installed,
 `config/dev-tools/phpunit.xml` is a copy (not a symlink), the git repository exists,

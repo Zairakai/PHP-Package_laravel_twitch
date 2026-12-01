@@ -27,16 +27,26 @@ final class TwitchApiException extends RuntimeException
         );
     }
 
+    /**
+     * The exception of a failed call, built from the exception of the HTTP client: its error is the one that `TwitchError::from()` reads
+     * in it, and the exception of the client is kept as the previous one.
+     */
     public static function from(Throwable $throwable): self
     {
         return new self(TwitchError::from($throwable), $throwable);
     }
 
+    /**
+     * The stable code of the error, the one of `$error`.
+     */
     public function errorCode(): string
     {
         return $this->error->code;
     }
 
+    /**
+     * The HTTP status of the error, the one of `$error`.
+     */
     public function status(): int
     {
         return $this->error->status;

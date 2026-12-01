@@ -19,6 +19,10 @@ final class EncryptTokensCommand extends Command
 
     protected $signature = 'twitch:encrypt-tokens';
 
+    /**
+     * Encrypts, with the key of the application, the access and refresh tokens of the stored users that are still in clear text. A token that
+     * is already encrypted is left as it is. It returns a success.
+     */
     public function handle(): int
     {
         $table   = new TwitchUser()->getTable();

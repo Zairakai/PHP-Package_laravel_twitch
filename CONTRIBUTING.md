@@ -24,12 +24,12 @@
 
 | Type | Guidelines |
 | :--- | :--- |
-| **🐛 Bug Reports** | Open an [issue][issues] with minimal reproduction steps, expected vs actual behavior, PHP/Laravel/Twitch API versions. |
-| **✨ Feature Requests** | Describe the use case in an [issue][issues]. Must fit the scope (Helix API, OAuth, EventSub, TwitchUser persistence). |
-| **🔌 Helix API Methods** | Add trait in `src/Services/Concerns/Has*Methods.php`. Use existing traits as reference. Add mock-based tests. |
-| **🔐 OAuth / Auth** | Covers `TwitchOAuthService`, `TwitchAuthController`, and token lifecycle. All branches must be tested. |
-| **📦 DTOs** | In `src/Dto/`. Use `spatie/laravel-data`. Keep DTOs immutable and typed. |
-| **⚙️ ServiceProvider** | Registration, config merging, route loading only. No business logic. |
+| **Bug Reports** | Open an [issue][issues] with minimal reproduction steps, expected vs actual behavior, PHP/Laravel/Twitch API versions. |
+| **Feature Requests** | Describe the use case in an [issue][issues]. Must fit the scope (Helix API, OAuth, EventSub, TwitchUser persistence). |
+| **Helix API Methods** | Add trait in `src/Services/Concerns/Has*Methods.php`. Use existing traits as reference. Add mock-based tests. |
+| **OAuth / Auth** | Covers `TwitchOAuthService`, `TwitchAuthController`, and token lifecycle. All branches must be tested. |
+| **DTOs** | In `src/Dto/`. Use `spatie/laravel-data`. Keep DTOs immutable and typed. |
+| **ServiceProvider** | Registration, config merging, route loading only. No business logic. |
 
 ---
 
@@ -41,16 +41,23 @@
 | `make phpstan` | PHPStan | PHP static analysis (Level Max). |
 | `make pint` | Pint | Check code style. |
 | `make pint-fix` | Pint | Fix code style automatically. |
-| `make quality-fix` | All | Apply every automatic fix (Markdown, Rector, layout, Pint). |
-| `make test` | PHPUnit | Run unit tests. |
-| `make test-ci` | PHPUnit | Run the tests with the coverage and the junit report (`build/logs/`). |
-| `make bats` | Bats | Run the structure tests of the repository. |
-| `make ci` | All | The whole gate: quality, tests and Bats. |
+| `make test` | PHPUnit | Run unit tests with coverage. |
 | `make markdownlint` | Markdownlint | Validate Markdown documentation. |
-| `make config-check` | laravel-dev-tools | Check that every configuration file is where its tool reads it. |
-| `make setup-check` | laravel-dev-tools | Tell which published files are late on the package (`make setup-update` publishes them again). |
 
-The configuration of each tool is in `config/dev-tools/`: edit it there, never at the root.
+---
+
+## Documentation site
+
+The site has the guides and the reference of the classes, read from the source: write the documentation where the class or the method is written, and it cannot drift from the code.
+
+| Where | What |
+| :--- | :--- |
+| `docs/data/guides/*.md` | The guides, written by hand, with their own front matter. |
+| The rest of `docs/` | The template of the site, published by `laravel-dev-tools` (`bash vendor/zairakai/laravel-dev-tools/scripts/setup-package.sh --publish=docs`): do not edit it here. |
+
+- Try the site, in the PHP image: `composer install`, then `cd docs && npm install && npm run build`, and serve `docs/dist`.
+- The job `pages` of the pipeline builds the site of every released version from its own tag, and of `main` as `next`. Only the latest version is indexed.
+- The pages and the assets are generated and not committed.
 
 ---
 

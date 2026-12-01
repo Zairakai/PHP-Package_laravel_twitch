@@ -22,6 +22,10 @@ final class PublishLangCommand extends Command
         {--list : List the languages of the package}
         {--force : Replace the files that already exist}';
 
+    /**
+     * Publishes the translations of the errors for the locales that are asked for, or lists the locales that exist with `--list`. It
+     * returns a failure, and publishes nothing, when a locale that is asked for does not exist.
+     */
     public function handle(Filesystem $files): int
     {
         $available = $this->available($files);

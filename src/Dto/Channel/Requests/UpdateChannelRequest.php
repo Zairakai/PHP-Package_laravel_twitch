@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for updating a channel's properties.
  *
- * All fields are optional — send only the ones you want to change.
+ * All fields are optional - send only the ones you want to change.
  *
  * @see https://dev.twitch.tv/docs/api/reference/#modify-channel-information
  */
@@ -35,7 +35,7 @@ class UpdateChannelRequest extends TwitchData
         public readonly ?string $title = null,
 
         /**
-         * @var int|null Stream delay in seconds (0–900, partner only)
+         * @var int|null Stream delay in seconds (0-900, partner only)
          */
         public readonly ?int $delay = null,
 
