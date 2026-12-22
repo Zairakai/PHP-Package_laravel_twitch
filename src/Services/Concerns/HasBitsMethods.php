@@ -9,6 +9,8 @@ use Zairakai\LaravelTwitch\Dto\Bits\BitsLeaderboardEntry;
 use Zairakai\LaravelTwitch\Dto\Bits\Cheermote;
 use Zairakai\LaravelTwitch\Dto\Bits\CustomPowerUp;
 use Zairakai\LaravelTwitch\Dto\Bits\ExtensionTransaction;
+use Zairakai\LaravelTwitch\Dto\Bits\Requests\CreateCustomPowerUpRequest;
+use Zairakai\LaravelTwitch\Dto\Bits\Requests\UpdateCustomPowerUpRequest;
 use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 
 /**
@@ -18,6 +20,46 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
  */
 trait HasBitsMethods
 {
+    /**
+     * Create a Custom Power-up (open beta). A channel holds at most 50, enabled or not.
+     *
+     * Requires: channel:manage:power_ups
+     */
+    public function createCustomPowerUp(
+        string $broadcasterId,
+        CreateCustomPowerUpRequest $createCustomPowerUpRequest,
+    ): CustomPowerUp {
+        /** @var array<string, mixed> $requestData */
+        $requestData = array_filter($createCustomPowerUpRequest->toArray(), static fn (mixed $v): bool => null !== $v);
+
+        $raw = $this->makeQueryAndBodyRequest(
+            'POST',
+            '/bits/custom_power_ups',
+            [
+                'broadcaster_id' => $broadcasterId,
+            ],
+            $requestData,
+        );
+
+        /** @var array<int, array<string, mixed>> $items */
+        $items = $raw['data'];
+
+        return CustomPowerUp::from($items[0]);
+    }
+
+    /**
+     * Delete a Custom Power-up (open beta). Only the application that created it can.
+     *
+     * Requires: channel:manage:power_ups
+     */
+    public function deleteCustomPowerUp(string $broadcasterId, string $powerUpId): void
+    {
+        $this->makeRequest('DELETE', '/bits/custom_power_ups', [
+            'broadcaster_id' => $broadcasterId,
+            'id'             => $powerUpId,
+        ]);
+    }
+
     /**
      * Get the top bits leaderboard for a broadcaster's channel.
      *
@@ -97,20 +139,28 @@ trait HasBitsMethods
      * distinct from a specific redemption of one, see
      * ChannelCustomPowerUpRedemptionAddEvent).
      *
-     * Requires: bits:read
+     * Requires: bits:read or channel:manage:power_ups
      *
-     * @param string|array<string>|null $powerUpIds Filter by specific Power-up id(s), max 50
+     * @param string|array<string>|null $powerUpIds     Filter by specific Power-up id(s), max 50
+     * @param bool                      $onlyManageable Only the Power-ups that this application can manage
      *
      * @return DataCollection<int, CustomPowerUp>
      */
-    public function getCustomPowerUps(string $broadcasterId, string|array|null $powerUpIds = null): DataCollection
-    {
+    public function getCustomPowerUps(
+        string $broadcasterId,
+        string|array|null $powerUpIds = null,
+        bool $onlyManageable = false,
+    ): DataCollection {
         $params = [
             'broadcaster_id' => $broadcasterId,
         ];
 
         if (null !== $powerUpIds) {
             $params['id'] = $powerUpIds;
+        }
+
+        if ($onlyManageable) {
+            $params['only_manageable_rewards'] = 'true';
         }
 
         $raw = $this->makeRequest(
@@ -163,5 +213,34 @@ trait HasBitsMethods
         );
 
         return PaginatedResult::fromRaw($raw, ExtensionTransaction::class);
+    }
+
+    /**
+     * Update a Custom Power-up (open beta). Only the application that created it can.
+     *
+     * Requires: channel:manage:power_ups
+     */
+    public function updateCustomPowerUp(
+        string $broadcasterId,
+        string $powerUpId,
+        UpdateCustomPowerUpRequest $updateCustomPowerUpRequest,
+    ): CustomPowerUp {
+        /** @var array<string, mixed> $requestData */
+        $requestData = array_filter($updateCustomPowerUpRequest->toArray(), static fn (mixed $v): bool => null !== $v);
+
+        $raw = $this->makeQueryAndBodyRequest(
+            'PATCH',
+            '/bits/custom_power_ups',
+            [
+                'broadcaster_id' => $broadcasterId,
+                'id'             => $powerUpId,
+            ],
+            $requestData,
+        );
+
+        /** @var array<int, array<string, mixed>> $items */
+        $items = $raw['data'];
+
+        return CustomPowerUp::from($items[0]);
     }
 }

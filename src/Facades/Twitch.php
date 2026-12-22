@@ -13,7 +13,10 @@ use Zairakai\LaravelTwitch\Dto\Analytics\ExtensionAnalytics;
 use Zairakai\LaravelTwitch\Dto\Analytics\GameAnalytics;
 use Zairakai\LaravelTwitch\Dto\Bits\BitsLeaderboardEntry;
 use Zairakai\LaravelTwitch\Dto\Bits\Cheermote;
+use Zairakai\LaravelTwitch\Dto\Bits\CustomPowerUp;
 use Zairakai\LaravelTwitch\Dto\Bits\ExtensionTransaction;
+use Zairakai\LaravelTwitch\Dto\Bits\Requests\CreateCustomPowerUpRequest;
+use Zairakai\LaravelTwitch\Dto\Bits\Requests\UpdateCustomPowerUpRequest;
 use Zairakai\LaravelTwitch\Dto\Channel\Channel;
 use Zairakai\LaravelTwitch\Dto\Channel\ChannelEditor;
 use Zairakai\LaravelTwitch\Dto\Channel\Requests\CreateScheduleSegmentRequest;
@@ -117,6 +120,10 @@ use Zairakai\LaravelTwitch\Services\TwitchApiService;
  * ── Bits & Cheermotes (HasBitsMethods) ────────────────────────────────────────
  * @method static DataCollection<int, BitsLeaderboardEntry>  getBitsLeaderboard(int $count = 10, string $period = 'ALL', string|null $userId = null, string|null $startedAt = null)
  * @method static DataCollection<int, Cheermote>             getCheermotes(string|null $broadcasterId = null)
+ * @method static DataCollection<int, CustomPowerUp>         getCustomPowerUps(string $broadcasterId, string|array<string>|null $powerUpIds = null, bool $onlyManageable = false)
+ * @method static CustomPowerUp                              createCustomPowerUp(string $broadcasterId, CreateCustomPowerUpRequest $request)
+ * @method static CustomPowerUp                              updateCustomPowerUp(string $broadcasterId, string $powerUpId, UpdateCustomPowerUpRequest $request)
+ * @method static void                                       deleteCustomPowerUp(string $broadcasterId, string $powerUpId)
  * @method static PaginatedResult<ExtensionTransaction>      getExtensionTransactions(string $extensionId, string|array<string>|null $transactionIds = null, string|null $after = null, int $first = 20)
  *
  * ── Channel (HasChannelMethods) ───────────────────────────────────────────────
