@@ -19,7 +19,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchannel_points_automatic_reward_redemptionadd
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel-points#channel-channel-points-automatic-reward-redemption-add
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelChannelPointsAutomaticRewardRedemptionAddEvent extends TwitchData implements EventSubEvent

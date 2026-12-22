@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the update status for a batch of entitlements.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#update-drops-entitlements
+ * @see https://dev.twitch.tv/docs/api/reference/entitlements#update-drops-entitlements
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class EntitlementStatus extends TwitchData

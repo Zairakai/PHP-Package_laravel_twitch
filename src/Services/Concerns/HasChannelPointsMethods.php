@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 /**
  * Twitch Channel Points API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-custom-reward
+ * @see https://dev.twitch.tv/docs/api/reference/channel-points#get-custom-reward
  */
 trait HasChannelPointsMethods
 {
@@ -30,9 +30,9 @@ trait HasChannelPointsMethods
         /** @var array<string, mixed> $requestData */
         $requestData = array_filter($createCustomRewardRequest->toArray(), static fn (mixed $v): bool => null !== $v);
 
-        $raw = $this->makeRequest('POST', '/channel_points/custom_rewards', array_merge([
+        $raw = $this->makeQueryAndBodyRequest('POST', '/channel_points/custom_rewards', [
             'broadcaster_id' => $broadcasterId,
-        ], $requestData));
+        ], $requestData);
 
         /** @var array<int, array<string, mixed>> $items */
         $items = $raw['data'];
@@ -155,10 +155,10 @@ trait HasChannelPointsMethods
         /** @var array<string, mixed> $requestData */
         $requestData = array_filter($updateCustomRewardRequest->toArray(), static fn (mixed $v): bool => null !== $v);
 
-        $raw = $this->makeRequest('PATCH', '/channel_points/custom_rewards', array_merge([
+        $raw = $this->makeQueryAndBodyRequest('PATCH', '/channel_points/custom_rewards', [
             'broadcaster_id' => $broadcasterId,
             'id'             => $rewardId,
-        ], $requestData));
+        ], $requestData);
 
         /** @var array<int, array<string, mixed>> $items */
         $items = $raw['data'];
@@ -183,11 +183,12 @@ trait HasChannelPointsMethods
         string|array $redemptionIds,
         string $status,
     ): DataCollection {
-        $raw = $this->makeRequest('PATCH', '/channel_points/custom_rewards/redemptions', [
+        $raw = $this->makeQueryAndBodyRequest('PATCH', '/channel_points/custom_rewards/redemptions', [
             'broadcaster_id' => $broadcasterId,
             'reward_id'      => $rewardId,
             'id'             => $redemptionIds,
-            'status'         => strtoupper($status),
+        ], [
+            'status' => strtoupper($status),
         ]);
 
         /** @var list<array<string, mixed>> $items */

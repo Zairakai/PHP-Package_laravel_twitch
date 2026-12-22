@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch emote (channel, global, or emote set).
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-emotes
+ * @see https://dev.twitch.tv/docs/api/reference/chat#get-channel-emotes
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Emote extends TwitchData

@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the Guest Star settings for a broadcaster's channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-guest-star-settings
+ * @see https://dev.twitch.tv/docs/api/reference/guest-star#get-channel-guest-star-settings
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class GuestStarSettings extends TwitchData

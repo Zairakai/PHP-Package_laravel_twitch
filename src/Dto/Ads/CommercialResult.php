@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the result of starting a commercial.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#start-commercial
+ * @see https://dev.twitch.tv/docs/api/reference/ads#start-commercial
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class CommercialResult extends TwitchData

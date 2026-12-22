@@ -17,7 +17,7 @@ use Zairakai\LaravelTwitch\Exceptions\ConduitShardsUpdateFailed;
  *
  * Conduits are a transport for EventSub that enables high-scale, multi-shard deployments.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-conduits
+ * @see https://dev.twitch.tv/docs/api/reference/conduits#get-conduits
  */
 trait HasConduitsMethods
 {

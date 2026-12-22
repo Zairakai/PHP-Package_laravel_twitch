@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelvipadd
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-vip-add
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelVipAddEvent extends TwitchData implements EventSubEvent

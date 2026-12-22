@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 /**
  * Twitch Analytics API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-extension-analytics
+ * @see https://dev.twitch.tv/docs/api/reference/analytics#get-extension-analytics
  */
 trait HasAnalyticsMethods
 {

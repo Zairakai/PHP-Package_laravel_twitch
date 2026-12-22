@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * null, regardless of which one the single reference example happened to
  * show (only `mod` was populated there).
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelmoderate
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel-moderation#channel-moderate
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelModerateEvent extends TwitchData implements EventSubEvent

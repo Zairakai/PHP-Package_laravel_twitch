@@ -31,7 +31,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * }
  * ```
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchatmessage
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-chat-message
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Message extends TwitchData

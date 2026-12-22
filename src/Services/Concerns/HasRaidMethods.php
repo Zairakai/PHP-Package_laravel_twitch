@@ -10,7 +10,7 @@ use Zairakai\LaravelTwitch\Dto\Raids\Raid;
 /**
  * Twitch Raids, Hype Train, and Whispers API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#start-a-raid
+ * @see https://dev.twitch.tv/docs/api/reference/raids#start-a-raid
  */
 trait HasRaidMethods
 {
@@ -94,7 +94,7 @@ trait HasRaidMethods
      */
     public function startRaid(string $fromBroadcasterId, string $toBroadcasterId): Raid
     {
-        $raw = $this->makeRequest('POST', '/raids', [
+        $raw = $this->makeQueryRequest('POST', '/raids', [
             'from_broadcaster_id' => $fromBroadcasterId,
             'to_broadcaster_id'   => $toBroadcasterId,
         ]);

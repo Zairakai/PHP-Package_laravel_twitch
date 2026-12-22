@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents an EventSub conduit.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-conduits
+ * @see https://dev.twitch.tv/docs/api/reference/conduits#get-conduits
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Conduit extends TwitchData

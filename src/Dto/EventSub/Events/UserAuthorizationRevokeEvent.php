@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#userauthorizationrevoke
+ * @see https://dev.twitch.tv/docs/eventsub/reference/user#user-authorization-revoke
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class UserAuthorizationRevokeEvent extends TwitchData implements EventSubEvent

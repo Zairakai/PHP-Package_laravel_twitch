@@ -101,6 +101,7 @@ return [
         // Subscriptions & Bits
         'channel:read:subscriptions',
         'bits:read',
+        'channel:manage:power_ups',
 
         // Goals
         'channel:read:goals',

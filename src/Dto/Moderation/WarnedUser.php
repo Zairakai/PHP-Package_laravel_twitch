@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the result of issuing a warning to a user.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#warn-chat-user
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#warn-chat-user
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class WarnedUser extends TwitchData

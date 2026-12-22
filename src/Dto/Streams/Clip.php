@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch clip.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-clips
+ * @see https://dev.twitch.tv/docs/api/reference/clips#get-clips
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Clip extends TwitchData

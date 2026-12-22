@@ -29,7 +29,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * payload (snake_case) instead of a typed DTO. Confirmed against a real
  * notification captured 2026-08-26.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#automodmessagehold
+ * @see https://dev.twitch.tv/docs/eventsub/reference/automod#automod-message-hold
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class AutomodMessageHoldEvent extends TwitchData implements EventSubEvent

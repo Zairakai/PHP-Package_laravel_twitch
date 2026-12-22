@@ -18,7 +18,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelpollbegin
+ * @see https://dev.twitch.tv/docs/eventsub/reference/poll#channel-poll-begin
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelPollBeginEvent extends TwitchData implements EventSubEvent

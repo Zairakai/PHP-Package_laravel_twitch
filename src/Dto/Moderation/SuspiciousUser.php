@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a suspicious or restricted user in a broadcaster's channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#manage-held-automod-messages
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#manage-held-automod-messages
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class SuspiciousUser extends TwitchData

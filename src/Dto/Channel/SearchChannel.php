@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Note: this DTO differs from Channel (getChannel) - it includes live status fields.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#search-channels
+ * @see https://dev.twitch.tv/docs/api/reference/search#search-channels
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class SearchChannel extends TwitchData

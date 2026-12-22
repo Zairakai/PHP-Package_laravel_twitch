@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a broadcaster's stream key.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-stream-key
+ * @see https://dev.twitch.tv/docs/api/reference/streams#get-stream-key
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class StreamKey extends TwitchData

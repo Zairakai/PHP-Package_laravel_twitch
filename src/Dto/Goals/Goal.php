@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a creator goal (follower, subscription, new subscription, etc.).
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-creator-goals
+ * @see https://dev.twitch.tv/docs/api/reference/goals#get-creator-goals
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Goal extends TwitchData

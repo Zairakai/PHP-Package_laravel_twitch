@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a channel follower.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-followers
+ * @see https://dev.twitch.tv/docs/api/reference/channels#get-channel-followers
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Follower extends TwitchData

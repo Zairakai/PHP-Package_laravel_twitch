@@ -17,7 +17,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * Field set verified against the official example payloads (regular and shared
  * chat) on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchatmessage
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-chat-message
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelChatMessageEvent extends TwitchData implements EventSubEvent

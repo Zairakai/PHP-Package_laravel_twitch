@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Payload of a `channel.raid` EventSub notification.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelraid
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-raid
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelRaidEvent extends TwitchData implements EventSubEvent

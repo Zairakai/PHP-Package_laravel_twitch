@@ -15,7 +15,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Returned as a paginated item from getStreamMarkers.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-stream-markers
+ * @see https://dev.twitch.tv/docs/api/reference/streams#get-stream-markers
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class StreamMarkerGroup extends TwitchData

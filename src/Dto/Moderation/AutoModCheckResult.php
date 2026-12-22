@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the result of an AutoMod status check for a single message.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#check-automod-status
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#check-automod-status
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class AutoModCheckResult extends TwitchData

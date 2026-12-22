@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelshared_chatend
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-shared-chat-end
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelSharedChatEndEvent extends TwitchData implements EventSubEvent

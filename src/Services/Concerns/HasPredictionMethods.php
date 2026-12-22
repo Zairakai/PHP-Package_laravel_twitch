@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\Predictions\Requests\CreatePredictionRequest;
 /**
  * Twitch Predictions API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-predictions
+ * @see https://dev.twitch.tv/docs/api/reference/predictions#get-predictions
  */
 trait HasPredictionMethods
 {

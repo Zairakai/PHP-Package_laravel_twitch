@@ -18,7 +18,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelpollprogress
+ * @see https://dev.twitch.tv/docs/eventsub/reference/poll#channel-poll-progress
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelPollProgressEvent extends TwitchData implements EventSubEvent

@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents an unban request in a broadcaster's channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-unban-requests
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#get-unban-requests
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class UnbanRequest extends TwitchData

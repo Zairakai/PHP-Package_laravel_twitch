@@ -9,6 +9,7 @@ use Closure;
 use GuzzleHttp\Client;
 use GuzzleHttp\Exception\BadResponseException;
 use GuzzleHttp\Exception\TransferException;
+use GuzzleHttp\Psr7\Query;
 use Illuminate\Contracts\Cache\LockTimeoutException;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Date;
@@ -380,6 +381,22 @@ class TwitchApiService
     }
 
     /**
+     * The query string as Twitch reads it: a list repeats its key (`id=a&id=b`, never `id[0]=a`), a boolean is written
+     * `true` or `false`, and a null value is left out.
+     *
+     * @param array<mixed> $params
+     */
+    private function buildQuery(array $params): string
+    {
+        $params = array_filter($params, static fn (mixed $value): bool => null !== $value);
+
+        return Query::build(array_map(
+            static fn (mixed $value): mixed => is_bool($value) ? var_export($value, true) : $value,
+            $params,
+        ));
+    }
+
+    /**
      * @return array<string, mixed>
      */
     private function decode(ResponseInterface $response): array
@@ -521,6 +538,10 @@ class TwitchApiService
         string $endpoint,
         array $options,
     ): ResponseInterface {
+        if (isset($options['query']) && is_array($options['query'])) {
+            $options['query'] = $this->buildQuery($options['query']);
+        }
+
         $renewed     = false;
         $rateRetries = 0;
 

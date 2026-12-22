@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * `.update` EventSub notifications - identical shape, `status` differs
  * (unfulfilled on add; fulfilled or canceled on update).
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchannel_points_custom_reward_redemptionadd
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel-points#channel-channel-points-custom-reward-redemption-add
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelPointsRedemptionEvent extends TwitchData implements EventSubEvent

@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\Polls\Requests\CreatePollRequest;
 /**
  * Twitch Polls API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-polls
+ * @see https://dev.twitch.tv/docs/api/reference/polls#get-polls
  */
 trait HasPollMethods
 {

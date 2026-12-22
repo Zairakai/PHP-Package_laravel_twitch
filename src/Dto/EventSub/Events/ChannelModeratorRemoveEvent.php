@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelmoderatorremove
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel-moderation#channel-moderator-remove
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelModeratorRemoveEvent extends TwitchData implements EventSubEvent

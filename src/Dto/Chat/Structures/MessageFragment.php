@@ -21,7 +21,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *   - Fragment 3: type=mention, mention={userId:"...", userLogin:"zairakai", userName:"Zairakai"}
  *   - Fragment 4: type=emote, emote={id:"...", emoteSetId:"...", ownerId:"...", format:["static"]}
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchatmessage
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-chat-message
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class MessageFragment extends TwitchData

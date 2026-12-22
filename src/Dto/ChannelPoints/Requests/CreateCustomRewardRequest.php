@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for creating a custom channel point reward.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#create-custom-rewards
+ * @see https://dev.twitch.tv/docs/api/reference/channel-points#create-custom-rewards
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class CreateCustomRewardRequest extends TwitchData
@@ -23,12 +23,12 @@ class CreateCustomRewardRequest extends TwitchData
         public readonly string $title,
 
         /**
-         * @var int Channel Points cost (1-1,000,000)
+         * @var int Channel Points cost (1-1,000,000,000)
          */
         public readonly int $cost,
 
         /**
-         * @var string|null Reward prompt shown at redemption (max 200 characters)
+         * @var string|null Reward prompt shown at redemption
          */
         public readonly ?string $prompt = null,
 

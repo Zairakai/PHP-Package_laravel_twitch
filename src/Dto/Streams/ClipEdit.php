@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the result of creating a clip (edit URL + clip ID).
  *
- * @see https://dev.twitch.tv/docs/api/reference/#create-clip
+ * @see https://dev.twitch.tv/docs/api/reference/clips#create-clip
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ClipEdit extends TwitchData

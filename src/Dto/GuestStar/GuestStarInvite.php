@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a pending Guest Star session invitation.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-guest-star-invites
+ * @see https://dev.twitch.tv/docs/api/reference/guest-star#get-guest-star-invites
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class GuestStarInvite extends TwitchData

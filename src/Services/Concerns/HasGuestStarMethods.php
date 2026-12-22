@@ -15,7 +15,7 @@ use Zairakai\LaravelTwitch\Dto\GuestStar\Requests\UpdateGuestStarSlotSettingsReq
 /**
  * Twitch Guest Star API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-guest-star-settings
+ * @see https://dev.twitch.tv/docs/api/reference/guest-star#get-channel-guest-star-settings
  */
 trait HasGuestStarMethods
 {
@@ -31,7 +31,7 @@ trait HasGuestStarMethods
         string $guestId,
         string $slotId,
     ): void {
-        $this->makeRequest('POST', '/guest_star/slot', [
+        $this->makeQueryRequest('POST', '/guest_star/slot', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
             'session_id'     => $sessionId,
@@ -47,7 +47,7 @@ trait HasGuestStarMethods
      */
     public function createGuestStarSession(string $broadcasterId): GuestStarSession
     {
-        $raw = $this->makeRequest('POST', '/guest_star/session', [
+        $raw = $this->makeQueryRequest('POST', '/guest_star/session', [
             'broadcaster_id' => $broadcasterId,
         ]);
 
@@ -208,7 +208,7 @@ trait HasGuestStarMethods
         string $sessionId,
         string $guestId,
     ): void {
-        $this->makeRequest('POST', '/guest_star/invites', [
+        $this->makeQueryRequest('POST', '/guest_star/invites', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
             'session_id'     => $sessionId,
@@ -235,9 +235,9 @@ trait HasGuestStarMethods
         // Twitch documents this route with `broadcaster_id` only (the token user must be the broadcaster): no moderator.
         unset($settingsData['broadcaster_audio_setting']);
 
-        $this->makeRequest('PATCH', '/guest_star/channel_settings', array_merge([
+        $this->makeQueryAndBodyRequest('PATCH', '/guest_star/channel_settings', [
             'broadcaster_id' => $broadcasterId,
-        ], $settingsData));
+        ], $settingsData);
     }
 
     /**
@@ -267,7 +267,7 @@ trait HasGuestStarMethods
 
         $params['destination_slot_id'] = $destinationSlotId;
 
-        $this->makeRequest(
+        $this->makeQueryRequest(
             'PATCH',
             '/guest_star/slot',
             $params,
@@ -295,7 +295,7 @@ trait HasGuestStarMethods
         // Twitch dropped `volume` from the reference (2026-11-10: not supported): never sent.
         unset($settingsData['volume']);
 
-        $this->makeRequest('PATCH', '/guest_star/slot_settings', array_merge([
+        $this->makeQueryRequest('PATCH', '/guest_star/slot_settings', array_merge([
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
             'session_id'     => $sessionId,

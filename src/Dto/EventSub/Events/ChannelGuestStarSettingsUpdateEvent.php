@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelguest_star_settingsupdate
+ * @see https://dev.twitch.tv/docs/eventsub/reference/guest-star#channel-guest-star-settings-update
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelGuestStarSettingsUpdateEvent extends TwitchData implements EventSubEvent

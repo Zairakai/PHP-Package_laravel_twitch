@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelcharity_campaigndonate
+ * @see https://dev.twitch.tv/docs/eventsub/reference/charity#channel-charity-campaign-donate
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelCharityCampaignDonateEvent extends TwitchData implements EventSubEvent

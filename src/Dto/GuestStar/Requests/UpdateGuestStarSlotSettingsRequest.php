@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * All fields are optional - only non-null fields are sent to the API.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#update-guest-star-slot-settings
+ * @see https://dev.twitch.tv/docs/api/reference/guest-star#update-guest-star-slot-settings
  */
 #[MapInputName(SnakeCaseMapper::class)]
 #[MapOutputName(SnakeCaseMapper::class)]

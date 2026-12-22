@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * All fields are optional - send only the ones you want to change.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#modify-channel-information
+ * @see https://dev.twitch.tv/docs/api/reference/channels#modify-channel-information
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class UpdateChannelRequest extends TwitchData

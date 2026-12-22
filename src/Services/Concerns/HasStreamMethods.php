@@ -19,7 +19,7 @@ use Zairakai\LaravelTwitch\Dto\Streams\Video;
 /**
  * Twitch Stream, Clip, and Video API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-streams
+ * @see https://dev.twitch.tv/docs/api/reference/streams#get-streams
  */
 trait HasStreamMethods
 {
@@ -54,7 +54,7 @@ trait HasStreamMethods
             $params['duration'] = $duration;
         }
 
-        $raw = $this->makeRequest(
+        $raw = $this->makeQueryRequest(
             'POST',
             '/clips',
             $params,
@@ -104,7 +104,7 @@ trait HasStreamMethods
             $params['duration'] = $duration;
         }
 
-        $raw = $this->makeRequest(
+        $raw = $this->makeQueryRequest(
             'POST',
             '/videos/clips',
             $params,

@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelcustom_power_up_redemptionadd
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-custom-power-up-redemption-add
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelCustomPowerUpRedemptionAddEvent extends TwitchData implements EventSubEvent

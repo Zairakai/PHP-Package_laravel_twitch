@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for creating a prediction.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#create-prediction
+ * @see https://dev.twitch.tv/docs/api/reference/predictions#create-prediction
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class CreatePredictionRequest extends TwitchData
@@ -36,7 +36,7 @@ class CreatePredictionRequest extends TwitchData
         public readonly array $outcomes,
 
         /**
-         * @var int Voting window in seconds (30-1800)
+         * @var int Voting window in seconds (1-1800)
          */
         public readonly int $predictionWindow,
     ) {}

@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the result of snoozing the next scheduled ad.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#snooze-next-ad
+ * @see https://dev.twitch.tv/docs/api/reference/ads#snooze-next-ad
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class AdSnooze extends TwitchData
