@@ -17,12 +17,14 @@
 </g>
 </g>
 <text x="440" y="270" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-weight="700" font-size="72" fill="#FFFFFF">Laravel Twitch</text>
-<text x="444" y="340" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="34" fill="#FFFFFF" fill-opacity=".85">Twitch Helix, OAuth and EventSub.</text>
-<rect x="120" y="490" width="133" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="186.5" y="525" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Helix</text>
-<rect x="269.0" y="490" width="133" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="335.5" y="525" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">OAuth</text>
-<rect x="418.0" y="490" width="180" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="508" y="525" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">EventSub</text>
-<rect x="614.0" y="490" width="118" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="673" y="525" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">DTOs</text>
-<rect x="748.0" y="490" width="133" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="814.5" y="525" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Users</text>
+<text x="444" y="340" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">Twitch for Laravel: the Helix API with typed</text>
+<text x="444" y="380" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">responses, OAuth, and EventSub over</text>
+<text x="444" y="420" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">webhook, WebSocket and conduit.</text>
+<rect x="120" y="458" width="164" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="202" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Laravel</text>
+<rect x="300" y="458" width="149" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="374.5" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Twitch</text>
+<rect x="465" y="458" width="195" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="562.5" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Helix API</text>
+<rect x="676" y="458" width="133" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="742.5" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">OAuth</text>
+<rect x="825" y="458" width="180" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="915" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">EventSub</text>
 </g>
 <rect x="2" y="2" width="1276" height="636" rx="30" fill="none" stroke="#94A3B8" stroke-opacity=".55" stroke-width="4"/>
 </svg>
