@@ -25,12 +25,12 @@ class UpdateCustomRewardRequest extends TwitchData
         public readonly ?string $title = null,
 
         /**
-         * @var int|null Channel Points cost (1-1,000,000)
+         * @var int|null Channel Points cost (1-1,000,000,000)
          */
         public readonly ?int $cost = null,
 
         /**
-         * @var string|null Reward prompt (max 200 characters)
+         * @var string|null Reward prompt
          */
         public readonly ?string $prompt = null,
 
