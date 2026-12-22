@@ -26,5 +26,10 @@ class ChatNotificationSub extends TwitchData
         public string $subTier,
         public bool $isPrime,
         public int $durationMonths,
+
+        /**
+         * @var bool Whether the subscription is in a free trial
+         */
+        public bool $isFreeTrial = false,
     ) {}
 }

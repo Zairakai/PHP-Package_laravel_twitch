@@ -29,6 +29,11 @@ class ChannelSubscribeEvent extends TwitchData implements EventSubEvent
          */
         public string $tier,
         public bool $isGift,
+
+        /**
+         * @var bool Whether the notification is for the start of a free trial
+         */
+        public bool $isFreeTrial = false,
     ) {}
 
     public function getBroadcasterUserId(): string

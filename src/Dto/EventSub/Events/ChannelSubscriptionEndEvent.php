@@ -29,6 +29,11 @@ class ChannelSubscriptionEndEvent extends TwitchData implements EventSubEvent
          */
         public string $tier,
         public bool $isGift,
+
+        /**
+         * @var bool Whether the subscription that ended was a free trial
+         */
+        public bool $isFreeTrial = false,
     ) {}
 
     public function getBroadcasterUserId(): string

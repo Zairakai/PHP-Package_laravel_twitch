@@ -52,5 +52,10 @@ class SubscriptionCheck extends TwitchData
          * @var string|null Gifter display name (if gifted)
          */
         public ?string $gifterName = null,
+
+        /**
+         * @var bool Whether the subscription is in a free trial
+         */
+        public bool $isFreeTrial = false,
     ) {}
 }

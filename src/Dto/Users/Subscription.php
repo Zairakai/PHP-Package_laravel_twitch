@@ -77,5 +77,10 @@ class Subscription extends TwitchData
          * @var string|null Message left by gifter or subscriber
          */
         public ?string $message = null,
+
+        /**
+         * @var bool Whether the subscription is in a free trial
+         */
+        public bool $isFreeTrial = false,
     ) {}
 }
