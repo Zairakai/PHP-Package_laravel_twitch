@@ -21,6 +21,8 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelCharityCampaignStartEvent extends TwitchData implements EventSubEvent
 {
+    use ReadsCharityBroadcaster;
+
     public function __construct(
         public string $id,
         public string $broadcasterId,
