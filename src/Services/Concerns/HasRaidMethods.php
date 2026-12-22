@@ -94,7 +94,7 @@ trait HasRaidMethods
      */
     public function startRaid(string $fromBroadcasterId, string $toBroadcasterId): Raid
     {
-        $raw = $this->makeRequest('POST', '/raids', [
+        $raw = $this->makeQueryRequest('POST', '/raids', [
             'from_broadcaster_id' => $fromBroadcasterId,
             'to_broadcaster_id'   => $toBroadcasterId,
         ]);

@@ -40,12 +40,9 @@ trait HasChannelMethods
             static fn (mixed $v): bool => null !== $v,
         );
 
-        $raw = $this->makeRequest('POST', '/schedule/segment', array_merge(
-            [
-                'broadcaster_id' => $broadcasterId,
-            ],
-            $requestData,
-        ));
+        $raw = $this->makeQueryAndBodyRequest('POST', '/schedule/segment', [
+            'broadcaster_id' => $broadcasterId,
+        ], $requestData);
 
         return ScheduleSegment::from($this->firstScheduleSegment($raw));
     }
@@ -212,12 +209,9 @@ trait HasChannelMethods
         /** @var array<string, mixed> $requestData */
         $requestData = array_filter($updateChannelRequest->toArray(), static fn (mixed $v): bool => null !== $v);
 
-        $this->makeRequest('PATCH', '/channels', array_merge(
-            [
-                'broadcaster_id' => $broadcasterId,
-            ],
-            $requestData,
-        ));
+        $this->makeQueryAndBodyRequest('PATCH', '/channels', [
+            'broadcaster_id' => $broadcasterId,
+        ], $requestData);
     }
 
     /**
@@ -236,13 +230,10 @@ trait HasChannelMethods
             static fn (mixed $v): bool => null !== $v,
         );
 
-        $raw = $this->makeRequest('PATCH', '/schedule/segment', array_merge(
-            [
-                'broadcaster_id' => $broadcasterId,
-                'id'             => $segmentId,
-            ],
-            $requestData,
-        ));
+        $raw = $this->makeQueryAndBodyRequest('PATCH', '/schedule/segment', [
+            'broadcaster_id' => $broadcasterId,
+            'id'             => $segmentId,
+        ], $requestData);
 
         return ScheduleSegment::from($this->firstScheduleSegment($raw));
     }
@@ -262,7 +253,7 @@ trait HasChannelMethods
             static fn (mixed $v): bool => null !== $v,
         );
 
-        $this->makeRequest('PATCH', '/schedule/settings', array_merge(
+        $this->makeQueryRequest('PATCH', '/schedule/settings', array_merge(
             [
                 'broadcaster_id' => $broadcasterId,
             ],

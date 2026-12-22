@@ -47,7 +47,7 @@ trait HasUserMethods
             $params['source_context'] = strtolower($sourceContext);
         }
 
-        $this->makeRequest(
+        $this->makeQueryRequest(
             'PUT',
             '/users/blocks',
             $params,
@@ -393,7 +393,7 @@ trait HasUserMethods
             $params['description'] = $description;
         }
 
-        $raw = $this->makeRequest(
+        $raw = $this->makeQueryRequest(
             'PUT',
             '/users',
             $params,

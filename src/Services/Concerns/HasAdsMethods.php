@@ -39,7 +39,7 @@ trait HasAdsMethods
      */
     public function snoozeNextAd(string $broadcasterId): AdSnooze
     {
-        $raw = $this->makeRequest('POST', '/channels/ads/schedule/snooze', [
+        $raw = $this->makeQueryRequest('POST', '/channels/ads/schedule/snooze', [
             'broadcaster_id' => $broadcasterId,
         ]);
 

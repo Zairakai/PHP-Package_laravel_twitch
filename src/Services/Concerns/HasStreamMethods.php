@@ -54,7 +54,7 @@ trait HasStreamMethods
             $params['duration'] = $duration;
         }
 
-        $raw = $this->makeRequest(
+        $raw = $this->makeQueryRequest(
             'POST',
             '/clips',
             $params,
@@ -104,7 +104,7 @@ trait HasStreamMethods
             $params['duration'] = $duration;
         }
 
-        $raw = $this->makeRequest(
+        $raw = $this->makeQueryRequest(
             'POST',
             '/videos/clips',
             $params,
