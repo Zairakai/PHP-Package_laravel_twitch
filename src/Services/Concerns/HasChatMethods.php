@@ -21,7 +21,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
  *
  * Requires user access token with appropriate chat scopes.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#send-chat-message
+ * @see https://dev.twitch.tv/docs/api/reference/chat#send-chat-message
  */
 trait HasChatMethods
 {

@@ -10,7 +10,7 @@ use Zairakai\LaravelTwitch\Dto\ContentLabels\ContentClassificationLabel;
 /**
  * Twitch Content Classification Labels API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-content-classification-labels
+ * @see https://dev.twitch.tv/docs/api/reference/ccls#get-content-classification-labels
  */
 trait HasContentLabelsMethods
 {

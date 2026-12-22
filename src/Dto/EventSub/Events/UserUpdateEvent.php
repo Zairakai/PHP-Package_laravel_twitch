@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#userupdate
+ * @see https://dev.twitch.tv/docs/eventsub/reference/user#user-update
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class UserUpdateEvent extends TwitchData implements EventSubEvent

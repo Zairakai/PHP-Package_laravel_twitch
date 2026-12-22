@@ -11,7 +11,7 @@ namespace Zairakai\LaravelTwitch\Support;
  * has withdrawn (`channel.follow` v1 answers 410), so the default version is the latest one that the package's
  * DTOs read, not always `1`.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-reference/
+ * @see https://dev.twitch.tv/docs/eventsub/reference/
  */
 final class EventSubTypes
 {

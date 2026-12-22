@@ -21,7 +21,7 @@ use Zairakai\LaravelTwitch\Exceptions\TwitchApiException;
 /**
  * Twitch Channel API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-information
+ * @see https://dev.twitch.tv/docs/api/reference/channels#get-channel-information
  */
 trait HasChannelMethods
 {

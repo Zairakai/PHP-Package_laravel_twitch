@@ -24,7 +24,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 /**
  * Twitch Moderation API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#ban-user
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#ban-user
  */
 trait HasModerationMethods
 {

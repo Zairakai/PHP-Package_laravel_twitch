@@ -10,7 +10,7 @@ use Zairakai\LaravelTwitch\Dto\Raids\Raid;
 /**
  * Twitch Raids, Hype Train, and Whispers API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#start-a-raid
+ * @see https://dev.twitch.tv/docs/api/reference/raids#start-a-raid
  */
 trait HasRaidMethods
 {

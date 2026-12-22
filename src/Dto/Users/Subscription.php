@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a channel subscription.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-broadcaster-subscriptions
+ * @see https://dev.twitch.tv/docs/api/reference/subscriptions#get-broadcaster-subscriptions
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Subscription extends TwitchData

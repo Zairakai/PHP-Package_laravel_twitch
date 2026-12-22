@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a single segment in a broadcaster's stream schedule.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-stream-schedule
+ * @see https://dev.twitch.tv/docs/api/reference/schedule#get-channel-stream-schedule
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ScheduleSegment extends TwitchData

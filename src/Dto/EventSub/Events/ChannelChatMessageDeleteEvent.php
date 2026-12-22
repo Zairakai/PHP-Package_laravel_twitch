@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchatmessage_delete
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-chat-message-delete
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelChatMessageDeleteEvent extends TwitchData implements EventSubEvent

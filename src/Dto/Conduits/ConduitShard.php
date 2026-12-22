@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a single shard within an EventSub conduit.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-conduit-shards
+ * @see https://dev.twitch.tv/docs/api/reference/conduits#get-conduit-shards
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ConduitShard extends TwitchData

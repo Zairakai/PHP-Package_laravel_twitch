@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Returned by banUser() and timeoutUser(). For the list of banned users, see BannedUser.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#ban-user
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#ban-user
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class BanResult extends TwitchData

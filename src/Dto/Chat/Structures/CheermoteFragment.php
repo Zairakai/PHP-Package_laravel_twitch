@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * A cheermote fragment contains the Bits prefix and amount cheered.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchatmessage
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-chat-message
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class CheermoteFragment extends TwitchData

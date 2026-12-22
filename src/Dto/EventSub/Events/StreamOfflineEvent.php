@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Payload of a `stream.offline` EventSub notification.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#streamoffline
+ * @see https://dev.twitch.tv/docs/eventsub/reference/stream#stream-offline
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class StreamOfflineEvent extends TwitchData implements EventSubEvent

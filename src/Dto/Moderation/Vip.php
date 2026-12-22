@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a VIP user in a broadcaster's channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-vips
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#get-vips
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Vip extends TwitchData

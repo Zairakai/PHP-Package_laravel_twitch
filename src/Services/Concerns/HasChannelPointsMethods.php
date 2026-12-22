@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 /**
  * Twitch Channel Points API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-custom-reward
+ * @see https://dev.twitch.tv/docs/api/reference/channel-points#get-custom-reward
  */
 trait HasChannelPointsMethods
 {

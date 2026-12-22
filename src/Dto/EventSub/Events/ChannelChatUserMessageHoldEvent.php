@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchatuser_message_hold
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-chat-user-message-hold
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelChatUserMessageHoldEvent extends TwitchData implements EventSubEvent

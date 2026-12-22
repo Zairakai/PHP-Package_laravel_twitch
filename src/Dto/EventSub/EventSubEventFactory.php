@@ -95,7 +95,7 @@ use Zairakai\LaravelTwitch\Dto\EventSub\Events\UserWhisperMessageEvent;
  * GenericEventSubEvent - no notification is ever silently dropped or left
  * untyped at the object level.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types
+ * @see https://dev.twitch.tv/docs/eventsub/reference/
  */
 final class EventSubEventFactory
 {

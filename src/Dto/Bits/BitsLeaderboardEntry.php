@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a single entry in the Bits leaderboard.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-bits-leaderboard
+ * @see https://dev.twitch.tv/docs/api/reference/bits#get-bits-leaderboard
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class BitsLeaderboardEntry extends TwitchData

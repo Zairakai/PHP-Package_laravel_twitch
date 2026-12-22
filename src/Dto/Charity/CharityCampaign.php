@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents an active charity campaign for a broadcaster.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-charity-campaign
+ * @see https://dev.twitch.tv/docs/api/reference/charity#get-charity-campaign
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class CharityCampaign extends TwitchData

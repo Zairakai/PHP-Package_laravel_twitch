@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * Note: distinct from Emote (the API resource).
  * This is the lightweight fragment embedded in a message.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchatmessage
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-chat-message
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class EmoteFragment extends TwitchData

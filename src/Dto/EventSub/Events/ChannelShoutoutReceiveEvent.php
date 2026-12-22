@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelshoutoutreceive
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-shoutout-receive
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelShoutoutReceiveEvent extends TwitchData implements EventSubEvent

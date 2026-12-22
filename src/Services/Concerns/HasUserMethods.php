@@ -18,7 +18,7 @@ use Zairakai\LaravelTwitch\Dto\Users\UserAuthorization;
 /**
  * Twitch User API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-users
+ * @see https://dev.twitch.tv/docs/api/reference/users#get-users
  */
 trait HasUserMethods
 {

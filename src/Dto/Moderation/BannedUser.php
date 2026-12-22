@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a banned or timed-out user in a broadcaster's channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-banned-users
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#get-banned-users
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class BannedUser extends TwitchData

@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the ad schedule for a broadcaster's channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-ad-schedule
+ * @see https://dev.twitch.tv/docs/api/reference/ads#get-ad-schedule
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class AdSchedule extends TwitchData

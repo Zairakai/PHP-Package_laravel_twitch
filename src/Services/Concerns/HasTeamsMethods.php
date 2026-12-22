@@ -10,7 +10,7 @@ use Zairakai\LaravelTwitch\Dto\Teams\Team;
 /**
  * Twitch Teams API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-teams
+ * @see https://dev.twitch.tv/docs/api/reference/teams#get-channel-teams
  */
 trait HasTeamsMethods
 {

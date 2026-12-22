@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Payload of a `channel.subscription.end` EventSub notification.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelsubscriptionend
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-subscription-end
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelSubscriptionEndEvent extends TwitchData implements EventSubEvent

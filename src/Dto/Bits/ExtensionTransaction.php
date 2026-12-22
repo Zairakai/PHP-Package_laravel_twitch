@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Bits transaction made through an extension.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-extension-transactions
+ * @see https://dev.twitch.tv/docs/api/reference/bits#get-extension-transactions
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ExtensionTransaction extends TwitchData

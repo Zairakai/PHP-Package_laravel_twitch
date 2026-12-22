@@ -15,7 +15,7 @@ use Zairakai\LaravelTwitch\Dto\GuestStar\Requests\UpdateGuestStarSlotSettingsReq
 /**
  * Twitch Guest Star API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-guest-star-settings
+ * @see https://dev.twitch.tv/docs/api/reference/guest-star#get-channel-guest-star-settings
  */
 trait HasGuestStarMethods
 {

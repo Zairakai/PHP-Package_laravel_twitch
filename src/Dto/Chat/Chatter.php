@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a user currently in a broadcaster's chat.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-chatters
+ * @see https://dev.twitch.tv/docs/api/reference/chat#get-chatters
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Chatter extends TwitchData

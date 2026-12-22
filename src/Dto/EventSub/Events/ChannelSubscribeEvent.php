@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Payload of a `channel.subscribe` EventSub notification.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelsubscribe
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-subscribe
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelSubscribeEvent extends TwitchData implements EventSubEvent

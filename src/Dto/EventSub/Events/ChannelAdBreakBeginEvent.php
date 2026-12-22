@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelad_breakbegin
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-ad-break-begin
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelAdBreakBeginEvent extends TwitchData implements EventSubEvent

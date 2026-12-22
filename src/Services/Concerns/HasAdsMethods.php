@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\Ads\CommercialResult;
 /**
  * Twitch Ads API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#start-commercial
+ * @see https://dev.twitch.tv/docs/api/reference/ads#start-commercial
  */
 trait HasAdsMethods
 {

@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * All fields are optional - only provided fields will be updated.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#update-chat-settings
+ * @see https://dev.twitch.tv/docs/api/reference/chat#update-chat-settings
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class UpdateChatSettingsRequest extends TwitchData

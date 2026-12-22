@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch game / category.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-games
+ * @see https://dev.twitch.tv/docs/api/reference/games#get-games
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Game extends TwitchData

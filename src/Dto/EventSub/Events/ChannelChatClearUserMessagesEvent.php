@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchatclear_user_messages
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-chat-clear-user-messages
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelChatClearUserMessagesEvent extends TwitchData implements EventSubEvent

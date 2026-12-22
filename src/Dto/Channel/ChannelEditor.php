@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a channel editor.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-editors
+ * @see https://dev.twitch.tv/docs/api/reference/channels#get-channel-editors
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelEditor extends TwitchData

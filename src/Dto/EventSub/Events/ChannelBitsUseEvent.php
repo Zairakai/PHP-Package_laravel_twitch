@@ -20,7 +20,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * ChannelCustomPowerUpRedemptionAddEvent::$customPowerUp rather than
  * guessing a wrong nested DTO.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelbitsuse
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-bits-use
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelBitsUseEvent extends TwitchData implements EventSubEvent

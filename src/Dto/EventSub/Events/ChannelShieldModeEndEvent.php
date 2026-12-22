@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelshield_modeend
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel-moderation#channel-shield-mode-end
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelShieldModeEndEvent extends TwitchData implements EventSubEvent

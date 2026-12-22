@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a broadcaster's AutoMod settings.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-automod-settings
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#get-automod-settings
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class AutoModSettings extends TwitchData

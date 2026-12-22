@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Payload of a `stream.online` EventSub notification.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#streamonline
+ * @see https://dev.twitch.tv/docs/eventsub/reference/stream#stream-online
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class StreamOnlineEvent extends TwitchData implements EventSubEvent

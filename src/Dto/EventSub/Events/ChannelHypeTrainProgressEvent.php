@@ -19,7 +19,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelhype_trainprogress
+ * @see https://dev.twitch.tv/docs/eventsub/reference/hype-train#channel-hype-train-progress
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelHypeTrainProgressEvent extends TwitchData implements EventSubEvent

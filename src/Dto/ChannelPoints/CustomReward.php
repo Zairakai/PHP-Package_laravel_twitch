@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a custom channel point reward.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-custom-reward
+ * @see https://dev.twitch.tv/docs/api/reference/channel-points#get-custom-reward
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class CustomReward extends TwitchData

@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a channel where the user has moderator privileges.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-moderated-channels
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#get-moderated-channels
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ModeratedChannel extends TwitchData

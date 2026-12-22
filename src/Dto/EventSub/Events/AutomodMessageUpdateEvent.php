@@ -24,7 +24,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * AutoMod verdict under `automod`, same discriminated-union shape as the
  * sibling `automod.message.hold` (`AutomodMessageHoldEvent`).
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#automodmessageupdate
+ * @see https://dev.twitch.tv/docs/eventsub/reference/automod#automod-message-update
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class AutomodMessageUpdateEvent extends TwitchData implements EventSubEvent

@@ -10,7 +10,7 @@ namespace Zairakai\LaravelTwitch\Services\Concerns;
  * Extensions are interactive overlays and panels that enhance the Twitch viewer experience.
  * Note: Most of these endpoints require an Extension Client ID and JWT signed with the extension secret.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-extension-configuration-segment
+ * @see https://dev.twitch.tv/docs/api/reference/extensions#get-extension-configuration-segment
  */
 trait HasExtensionsMethods
 {

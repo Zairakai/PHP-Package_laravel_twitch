@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the chat settings for a broadcaster's channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-chat-settings
+ * @see https://dev.twitch.tv/docs/api/reference/chat#get-chat-settings
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChatSettings extends TwitchData

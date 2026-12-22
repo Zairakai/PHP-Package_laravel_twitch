@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Drops entitlement granted to a user.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-drops-entitlements
+ * @see https://dev.twitch.tv/docs/api/reference/entitlements#get-drops-entitlements
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class DropsEntitlement extends TwitchData

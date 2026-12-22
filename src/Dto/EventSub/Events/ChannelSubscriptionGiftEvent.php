@@ -15,7 +15,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * chose to gift anonymously (mirrors the is_anonymous pattern also seen on
  * channel.cheer).
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelsubscriptiongift
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-subscription-gift
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelSubscriptionGiftEvent extends TwitchData implements EventSubEvent

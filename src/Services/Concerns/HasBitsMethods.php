@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 /**
  * Twitch Bits API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-bits-leaderboard
+ * @see https://dev.twitch.tv/docs/api/reference/bits#get-bits-leaderboard
  */
 trait HasBitsMethods
 {

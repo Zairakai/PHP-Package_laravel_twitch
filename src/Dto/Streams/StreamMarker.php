@@ -17,8 +17,8 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * Used both as a standalone result from createStreamMarker and as a nested
  * item inside StreamMarkerVideo (returned by getStreamMarkers).
  *
- * @see https://dev.twitch.tv/docs/api/reference/#create-stream-marker
- * @see https://dev.twitch.tv/docs/api/reference/#get-stream-markers
+ * @see https://dev.twitch.tv/docs/api/reference/streams#create-stream-marker
+ * @see https://dev.twitch.tv/docs/api/reference/streams#get-stream-markers
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class StreamMarker extends TwitchData

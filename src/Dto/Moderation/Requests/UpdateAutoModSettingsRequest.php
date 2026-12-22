@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * Use either overall_level OR individual category levels, not both.
  * All fields are optional - only provided fields will be updated.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#update-automod-settings
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#update-automod-settings
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class UpdateAutoModSettingsRequest extends TwitchData

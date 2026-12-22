@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a clip's temporary download URLs, as returned by Get Clips Download.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-clips-download
+ * @see https://dev.twitch.tv/docs/api/reference/clips#get-clips-download
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ClipDownload extends TwitchData

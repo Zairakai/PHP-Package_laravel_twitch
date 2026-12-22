@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents an analytics report URL for a game.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-game-analytics
+ * @see https://dev.twitch.tv/docs/api/reference/analytics#get-game-analytics
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class GameAnalytics extends TwitchData

@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a user's chat color.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-user-chat-color
+ * @see https://dev.twitch.tv/docs/api/reference/chat#get-user-chat-color
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChatColor extends TwitchData

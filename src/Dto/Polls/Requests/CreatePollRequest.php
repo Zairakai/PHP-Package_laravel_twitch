@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for creating a poll.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#create-poll
+ * @see https://dev.twitch.tv/docs/api/reference/polls#create-poll
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class CreatePollRequest extends TwitchData

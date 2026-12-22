@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for adding a segment to a broadcaster's streaming schedule.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#create-channel-stream-schedule-segment
+ * @see https://dev.twitch.tv/docs/api/reference/schedule#create-channel-stream-schedule-segment
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class CreateScheduleSegmentRequest extends TwitchData

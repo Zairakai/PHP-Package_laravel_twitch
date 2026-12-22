@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch poll.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-polls
+ * @see https://dev.twitch.tv/docs/api/reference/polls#get-polls
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Poll extends TwitchData

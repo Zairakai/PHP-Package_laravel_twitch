@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the Shield Mode status for a broadcaster's channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-shield-mode-status
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#get-shield-mode-status
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ShieldMode extends TwitchData
