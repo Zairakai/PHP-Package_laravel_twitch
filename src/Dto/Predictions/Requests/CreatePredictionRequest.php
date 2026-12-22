@@ -36,7 +36,7 @@ class CreatePredictionRequest extends TwitchData
         public readonly array $outcomes,
 
         /**
-         * @var int Voting window in seconds (30-1800)
+         * @var int Voting window in seconds (1-1800)
          */
         public readonly int $predictionWindow,
     ) {}

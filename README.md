@@ -25,7 +25,7 @@ Twitch integration for Laravel: the Helix API with typed responses, OAuth, and E
 
 ## Features
 
-- **Helix API**: the 147 routes of the reference, through the `Twitch` facade. Every answer is a typed DTO: Twitch sends flags as `"1"` or `"false"` and numbers as strings, the DTOs give `bool`, `int` and `Carbon`.
+- **Helix API**: the 150 routes of the reference, Custom Power-ups included, through the `Twitch` facade. Every answer is a typed DTO: Twitch sends flags as `"1"` or `"false"` and numbers as strings, the DTOs give `bool`, `int` and `Carbon`.
 - **OAuth 2.0**: authorization code flow, refresh, validation and revocation, through the `TwitchOAuth` facade, with the routes and the controller to connect a user.
 - **EventSub**: subscriptions over webhook, WebSocket or conduit, signature check, replay and duplicate protection, and one typed event for each of the 79 subscription types.
 - **Reliable requests**: a 401 renews the token once, a 429 waits for `Ratelimit-Reset`, and a rate limiter keeps the calls under the limit of Twitch.
