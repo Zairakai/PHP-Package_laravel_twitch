@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * Cheerer identity fields are nullable - Twitch nulls them when the user
  * cheered anonymously.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelcheer
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-cheer
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelCheerEvent extends TwitchData implements EventSubEvent

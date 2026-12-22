@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * All fields are optional - only provided fields will be updated.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#update-custom-reward
+ * @see https://dev.twitch.tv/docs/api/reference/channel-points#update-custom-reward
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class UpdateCustomRewardRequest extends TwitchData

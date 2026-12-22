@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch raid.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#start-a-raid
+ * @see https://dev.twitch.tv/docs/api/reference/raids#start-a-raid
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Raid extends TwitchData

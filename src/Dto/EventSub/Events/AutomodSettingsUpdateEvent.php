@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * docs on 2026-08-09, not an extraction artifact) - kept as-is to match the
  * documented contract rather than silently reshaping it.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#automodsettingsupdate
+ * @see https://dev.twitch.tv/docs/eventsub/reference/automod#automod-settings-update
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class AutomodSettingsUpdateEvent extends TwitchData implements EventSubEvent

@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelguest_star_sessionend
+ * @see https://dev.twitch.tv/docs/eventsub/reference/guest-star#channel-guest-star-session-end
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelGuestStarSessionEndEvent extends TwitchData implements EventSubEvent

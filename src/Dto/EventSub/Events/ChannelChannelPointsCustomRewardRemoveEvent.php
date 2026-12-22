@@ -16,7 +16,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchannel_points_custom_rewardremove
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel-points#channel-channel-points-custom-reward-remove
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelChannelPointsCustomRewardRemoveEvent extends TwitchData implements EventSubEvent

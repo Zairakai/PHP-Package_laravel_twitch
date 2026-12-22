@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents an EventSub subscription.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-eventsub-subscriptions
+ * @see https://dev.twitch.tv/docs/api/reference/eventsub#get-eventsub-subscriptions
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Subscription extends TwitchData

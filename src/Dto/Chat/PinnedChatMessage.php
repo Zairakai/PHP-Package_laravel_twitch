@@ -20,7 +20,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * /helix/chat/pins. `endsAt` is null when the message is pinned until the
  * stream ends rather than for a fixed duration.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-pinned-chat-message
+ * @see https://dev.twitch.tv/docs/api/reference/chat#get-pinned-chat-message
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class PinnedChatMessage extends TwitchData

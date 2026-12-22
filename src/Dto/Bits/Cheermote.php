@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Cheermote with its available tiers.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-cheermotes
+ * @see https://dev.twitch.tv/docs/api/reference/bits#get-cheermotes
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Cheermote extends TwitchData

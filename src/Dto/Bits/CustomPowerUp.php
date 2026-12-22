@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * ChannelCustomPowerUpRedemptionAddEvent, which is a redemption of one of
  * these, not the catalog entry itself).
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-custom-power-up
+ * @see https://dev.twitch.tv/docs/api/reference/bits#get-custom-power-up
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class CustomPowerUp extends TwitchData

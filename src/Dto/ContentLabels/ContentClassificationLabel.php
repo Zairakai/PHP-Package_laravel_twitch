@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch content classification label.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-content-classification-labels
+ * @see https://dev.twitch.tv/docs/api/reference/ccls#get-content-classification-labels
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ContentClassificationLabel extends TwitchData

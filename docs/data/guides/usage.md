@@ -37,6 +37,18 @@ To get a new user token when Twitch answers 401, give the service a refresher:
 Twitch::setTokenRefresher(fn (): ?string => $this->renewAndReturnTheAccessToken());
 ```
 
+## Custom Power-ups
+
+Twitch has them in open beta. With the `channel:manage:power_ups` scope, your application creates them, then updates and deletes the ones it created.
+
+```php
+$powerUp = Twitch::createCustomPowerUp($broadcasterId, new CreateCustomPowerUpRequest(title: 'Confetti', bits: 100));
+
+Twitch::updateCustomPowerUp($broadcasterId, $powerUp->id, new UpdateCustomPowerUpRequest(isPaused: true));
+
+Twitch::deleteCustomPowerUp($broadcasterId, $powerUp->id);
+```
+
 ## EventSub
 
 ```php

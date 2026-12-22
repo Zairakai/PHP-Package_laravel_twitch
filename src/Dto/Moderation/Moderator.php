@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a channel moderator.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-moderators
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#get-moderators
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Moderator extends TwitchData

@@ -8,6 +8,7 @@ use GuzzleHttp\Client;
 use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Middleware;
+use GuzzleHttp\Psr7\Query;
 use GuzzleHttp\Psr7\Response;
 use InvalidArgumentException;
 use PHPUnit\Framework\Attributes\Test;
@@ -120,7 +121,7 @@ final class RequestShapeRegressionTest extends TestCase
             'chat',
         );
 
-        self::assertSame('chat', $this->sentBody()['source_context']);
+        self::assertSame('chat', $this->sentQuery()['source_context']);
     }
 
     #[Test]
@@ -199,10 +200,10 @@ final class RequestShapeRegressionTest extends TestCase
             new UpdateGuestStarSlotSettingsRequest(isLive: true, volume: 50),
         );
 
-        $body = $this->sentBody();
+        $query = $this->sentQuery();
 
-        self::assertTrue($body['is_live']);
-        self::assertArrayNotHasKey('volume', $body);
+        self::assertSame('true', $query['is_live']);
+        self::assertArrayNotHasKey('volume', $query);
     }
 
     #[Test]
@@ -497,7 +498,7 @@ final class RequestShapeRegressionTest extends TestCase
             'SPAM',
             'Chat',
         );
-        $block = $this->sentBody();
+        $block = $this->sentQuery();
 
         $this->makeService(new Response(204))->updateUserChatColor('111', 'Blue');
         $color = $this->sentQuery();
@@ -750,9 +751,12 @@ final class RequestShapeRegressionTest extends TestCase
 
         self::assertSame('PATCH', $request->getMethod());
         self::assertSame('/helix/guest_star/channel_settings', $request->getUri()->getPath());
-        self::assertSame('111', $body['broadcaster_id']);
+        self::assertSame([
+            'broadcaster_id' => '111',
+        ], $this->sentQuery());
         self::assertSame(4, $body['slot_count']);
         self::assertTrue($body['regenerate_browser_sources']);
+        self::assertArrayNotHasKey('broadcaster_id', $body);
         self::assertArrayNotHasKey('moderator_id', $body);
         self::assertArrayNotHasKey('broadcaster_audio_setting', $body);
     }
@@ -823,13 +827,11 @@ final class RequestShapeRegressionTest extends TestCase
     }
 
     /**
-     * @return array<int|string, array<mixed>|string>
+     * @return array<mixed>
      */
     private function sentQuery(): array
     {
-        parse_str($this->sentRequest()->getUri()->getQuery(), $query);
-
-        return $query;
+        return Query::parse($this->sentRequest()->getUri()->getQuery());
     }
 
     private function sentRequest(): RequestInterface

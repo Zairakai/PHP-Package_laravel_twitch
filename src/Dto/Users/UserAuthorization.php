@@ -12,7 +12,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * Represents whether a user has authorized the application, and the scopes
  * granted, as returned by Get Authorization By User.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-authorization-by-user
+ * @see https://dev.twitch.tv/docs/api/reference/users#get-authorization-by-user
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class UserAuthorization extends TwitchData

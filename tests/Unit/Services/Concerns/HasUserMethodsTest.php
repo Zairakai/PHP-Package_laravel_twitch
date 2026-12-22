@@ -7,6 +7,7 @@ namespace Zairakai\LaravelTwitch\Tests\Unit\Services\Concerns;
 use PHPUnit\Framework\Attributes\Test;
 use Zairakai\LaravelTwitch\Dto\Users\User;
 use Zairakai\LaravelTwitch\Services\TwitchApiService;
+use Zairakai\LaravelTwitch\Tests\Fixtures\MergesRequestShapes;
 use Zairakai\LaravelTwitch\Tests\TestCase;
 
 final class HasUserMethodsTest extends TestCase
@@ -18,6 +19,8 @@ final class HasUserMethodsTest extends TestCase
 
         $service = new class('client-id', 'secret', $capturedParams) extends TwitchApiService
         {
+            use MergesRequestShapes;
+
             public function __construct(
                 string $clientId,
                 string $clientSecret,
@@ -59,6 +62,8 @@ final class HasUserMethodsTest extends TestCase
     {
         $service = new class('client-id', 'secret') extends TwitchApiService
         {
+            use MergesRequestShapes;
+
             /**
              * @var list<array{method: string, endpoint: string, params: array<string, mixed>}>
              */
@@ -178,6 +183,8 @@ final class HasUserMethodsTest extends TestCase
     {
         $service = new class('client-id', 'secret') extends TwitchApiService
         {
+            use MergesRequestShapes;
+
             /**
              * @param array<string, mixed> $params
              */
@@ -218,6 +225,8 @@ final class HasUserMethodsTest extends TestCase
     {
         $service = new class('client-id', 'secret') extends TwitchApiService
         {
+            use MergesRequestShapes;
+
             /**
              * @param array<string, mixed> $params
              */

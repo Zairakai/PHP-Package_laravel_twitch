@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\Ads\CommercialResult;
 /**
  * Twitch Ads API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#start-commercial
+ * @see https://dev.twitch.tv/docs/api/reference/ads#start-commercial
  */
 trait HasAdsMethods
 {
@@ -39,7 +39,7 @@ trait HasAdsMethods
      */
     public function snoozeNextAd(string $broadcasterId): AdSnooze
     {
-        $raw = $this->makeRequest('POST', '/channels/ads/schedule/snooze', [
+        $raw = $this->makeQueryRequest('POST', '/channels/ads/schedule/snooze', [
             'broadcaster_id' => $broadcasterId,
         ]);
 

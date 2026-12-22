@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch user profile.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-users
+ * @see https://dev.twitch.tv/docs/api/reference/users#get-users
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class User extends TwitchData

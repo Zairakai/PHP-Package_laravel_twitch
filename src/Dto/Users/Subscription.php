@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a channel subscription.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-broadcaster-subscriptions
+ * @see https://dev.twitch.tv/docs/api/reference/subscriptions#get-broadcaster-subscriptions
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Subscription extends TwitchData
@@ -77,5 +77,10 @@ class Subscription extends TwitchData
          * @var string|null Message left by gifter or subscriber
          */
         public ?string $message = null,
+
+        /**
+         * @var bool Whether the subscription is in a free trial
+         */
+        public bool $isFreeTrial = false,
     ) {}
 }

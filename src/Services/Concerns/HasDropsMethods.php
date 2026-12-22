@@ -12,7 +12,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 /**
  * Twitch Drops Entitlements API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-drops-entitlements
+ * @see https://dev.twitch.tv/docs/api/reference/entitlements#get-drops-entitlements
  */
 trait HasDropsMethods
 {

@@ -12,7 +12,7 @@ use Zairakai\LaravelTwitch\Support\EventSubTypes;
 /**
  * Twitch EventSub management methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-eventsub-subscriptions
+ * @see https://dev.twitch.tv/docs/api/reference/eventsub#get-eventsub-subscriptions
  */
 trait HasEventSubMethods
 {

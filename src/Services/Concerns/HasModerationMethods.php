@@ -24,7 +24,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 /**
  * Twitch Moderation API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#ban-user
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#ban-user
  */
 trait HasModerationMethods
 {
@@ -38,10 +38,11 @@ trait HasModerationMethods
         string $moderatorId,
         string $text,
     ): BlockedTerm {
-        $raw = $this->makeRequest('POST', '/moderation/blocked_terms', [
+        $raw = $this->makeQueryAndBodyRequest('POST', '/moderation/blocked_terms', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
-            'text'           => $text,
+        ], [
+            'text' => $text,
         ]);
 
         /** @var array<int, array<string, mixed>> $items */
@@ -57,7 +58,7 @@ trait HasModerationMethods
      */
     public function addModerator(string $broadcasterId, string $userId): void
     {
-        $this->makeRequest('POST', '/moderation/moderators', [
+        $this->makeQueryRequest('POST', '/moderation/moderators', [
             'broadcaster_id' => $broadcasterId,
             'user_id'        => $userId,
         ]);
@@ -76,11 +77,12 @@ trait HasModerationMethods
         string $targetUserId,
         string $status,
     ): SuspiciousUser {
-        $raw = $this->makeRequest('POST', '/moderation/suspicious_users', [
+        $raw = $this->makeQueryAndBodyRequest('POST', '/moderation/suspicious_users', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
-            'user_id'        => $targetUserId,
-            'status'         => strtoupper($status),
+        ], [
+            'user_id' => $targetUserId,
+            'status'  => strtoupper($status),
         ]);
 
         /** @var array<int, array<string, mixed>> $items */
@@ -96,7 +98,7 @@ trait HasModerationMethods
      */
     public function addVip(string $broadcasterId, string $userId): void
     {
-        $this->makeRequest('POST', '/channels/vips', [
+        $this->makeQueryRequest('POST', '/channels/vips', [
             'broadcaster_id' => $broadcasterId,
             'user_id'        => $userId,
         ]);
@@ -121,10 +123,11 @@ trait HasModerationMethods
             $data['reason'] = $reason;
         }
 
-        $raw = $this->makeRequest('POST', '/moderation/bans', [
+        $raw = $this->makeQueryAndBodyRequest('POST', '/moderation/bans', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
-            'data'           => $data,
+        ], [
+            'data' => $data,
         ]);
 
         /** @var array<int, array<string, mixed>> $items */
@@ -510,7 +513,7 @@ trait HasModerationMethods
             $params['resolution_text'] = $resolution;
         }
 
-        $raw = $this->makeRequest(
+        $raw = $this->makeQueryRequest(
             'PATCH',
             '/moderation/unban_requests',
             $params,
@@ -532,10 +535,11 @@ trait HasModerationMethods
         string $moderatorId,
         bool $isActive,
     ): ShieldMode {
-        $raw = $this->makeRequest('PUT', '/moderation/shield_mode', [
+        $raw = $this->makeQueryAndBodyRequest('PUT', '/moderation/shield_mode', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
-            'is_active'      => $isActive,
+        ], [
+            'is_active' => $isActive,
         ]);
 
         /** @var array<int, array<string, mixed>> $items */
@@ -567,10 +571,11 @@ trait HasModerationMethods
             $data['reason'] = $reason;
         }
 
-        $raw = $this->makeRequest('POST', '/moderation/bans', [
+        $raw = $this->makeQueryAndBodyRequest('POST', '/moderation/bans', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
-            'data'           => $data,
+        ], [
+            'data' => $data,
         ]);
 
         /** @var array<int, array<string, mixed>> $items */
@@ -612,10 +617,10 @@ trait HasModerationMethods
             static fn (mixed $v): bool => null !== $v,
         );
 
-        $raw = $this->makeRequest('PUT', '/moderation/automod/settings', array_merge([
+        $raw = $this->makeQueryAndBodyRequest('PUT', '/moderation/automod/settings', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
-        ], $requestData));
+        ], $requestData);
 
         /** @var array<int, array<string, mixed>> $items */
         $items = $raw['data'];
@@ -642,10 +647,11 @@ trait HasModerationMethods
             $data['reason'] = $reason;
         }
 
-        $raw = $this->makeRequest('POST', '/moderation/warnings', [
+        $raw = $this->makeQueryAndBodyRequest('POST', '/moderation/warnings', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
-            'data'           => $data,
+        ], [
+            'data' => $data,
         ]);
 
         /** @var array<int, array<string, mixed>> $items */

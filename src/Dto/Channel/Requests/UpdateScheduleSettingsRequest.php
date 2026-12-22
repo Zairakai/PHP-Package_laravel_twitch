@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for updating the broadcaster's stream schedule settings (e.g. vacation mode).
  *
- * @see https://dev.twitch.tv/docs/api/reference/#update-channel-stream-schedule
+ * @see https://dev.twitch.tv/docs/api/reference/schedule#update-channel-stream-schedule
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class UpdateScheduleSettingsRequest extends TwitchData

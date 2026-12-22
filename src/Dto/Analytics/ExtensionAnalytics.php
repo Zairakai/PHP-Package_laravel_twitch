@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents an analytics report URL for an extension.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-extension-analytics
+ * @see https://dev.twitch.tv/docs/api/reference/analytics#get-extension-analytics
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ExtensionAnalytics extends TwitchData

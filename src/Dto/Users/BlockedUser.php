@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a user that the authenticated user has blocked.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-user-block-list
+ * @see https://dev.twitch.tv/docs/api/reference/users#get-user-block-list
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class BlockedUser extends TwitchData

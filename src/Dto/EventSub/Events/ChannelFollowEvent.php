@@ -18,7 +18,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * scope) - version 1 of this subscription type is deprecated. Pass
  * `version: '2'` to `Twitch::createEventSubSubscription()`.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelfollow
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-follow
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelFollowEvent extends TwitchData implements EventSubEvent

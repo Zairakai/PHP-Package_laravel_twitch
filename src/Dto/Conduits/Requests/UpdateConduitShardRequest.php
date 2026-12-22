@@ -12,7 +12,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Request DTO for a single shard update within a conduit.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#update-conduit-shards
+ * @see https://dev.twitch.tv/docs/api/reference/conduits#update-conduit-shards
  */
 #[MapInputName(SnakeCaseMapper::class)]
 #[MapOutputName(SnakeCaseMapper::class)]

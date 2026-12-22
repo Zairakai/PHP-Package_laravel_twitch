@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch video (VOD, highlight, or upload).
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-videos
+ * @see https://dev.twitch.tv/docs/api/reference/videos#get-videos
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Video extends TwitchData

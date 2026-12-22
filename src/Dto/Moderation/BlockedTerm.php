@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a blocked term in a broadcaster's channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-blocked-terms
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#get-blocked-terms
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class BlockedTerm extends TwitchData

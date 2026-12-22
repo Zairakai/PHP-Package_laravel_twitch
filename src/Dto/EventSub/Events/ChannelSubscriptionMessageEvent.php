@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * Sent when a subscriber renews their subscription with a resub message
  * ("sub rebuy" / resub) - distinct from a first-time channel.subscribe.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelsubscriptionmessage
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel#channel-subscription-message
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelSubscriptionMessageEvent extends TwitchData implements EventSubEvent

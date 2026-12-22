@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents an active Twitch stream.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-streams
+ * @see https://dev.twitch.tv/docs/api/reference/streams#get-streams
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Stream extends TwitchData

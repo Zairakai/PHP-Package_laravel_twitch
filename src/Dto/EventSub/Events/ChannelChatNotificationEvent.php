@@ -24,7 +24,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * than dedicated classes - their exact shape isn't confirmed by any fetched
  * example, guessing further nested structure risks being wrong.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelchatnotification
+ * @see https://dev.twitch.tv/docs/eventsub/reference/chat#channel-chat-notification
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelChatNotificationEvent extends TwitchData implements EventSubEvent

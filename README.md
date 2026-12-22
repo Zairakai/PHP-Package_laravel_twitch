@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://gitlab.com/zairakai/php-packages/laravel-twitch/-/raw/main/assets/banner.png" alt="Laravel Twitch: the Helix API, OAuth and EventSub for Laravel" width="720">
+  <img src="https://gitlab.com/zairakai/php-packages/laravel-twitch/-/raw/main/assets/banner.png" width="720" alt="Laravel Twitch: the Helix API, OAuth and EventSub for Laravel" style="display: block; width: 100%; max-width: 720px; margin: 0 auto;">
 </p>
 
 # Laravel Twitch
@@ -61,7 +61,17 @@ make quality   # Pint, PHPStan, Rector, PHPInsights, Markdownlint, ShellCheck
 
 ## Statistics
 
-![Statistics of laravel-twitch][stats-card]
+<details>
+<summary>Show the statistics</summary>
+
+<p style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 8px; max-width: 888px; margin: 0 auto;">
+  <img src="https://gitlab.com/zairakai/gitlab-profile/-/raw/main/assets/projects/laravel-twitch.svg" width="440" style="width: 100%; max-width: 440px; justify-self: center;" alt="Statistics of laravel-twitch" />
+  <img src="https://gitlab.com/zairakai/gitlab-profile/-/raw/main/assets/charts/projects/laravel-twitch/activity.svg" width="440" style="width: 100%; max-width: 440px; justify-self: center;" alt="Activity of laravel-twitch" />
+  <img src="https://gitlab.com/zairakai/gitlab-profile/-/raw/main/assets/charts/projects/laravel-twitch/punch-card.svg" width="440" style="width: 100%; max-width: 440px; justify-self: center;" alt="Punch card of laravel-twitch" />
+  <img src="https://gitlab.com/zairakai/gitlab-profile/-/raw/main/assets/charts/projects/laravel-twitch/releases.svg" width="440" style="width: 100%; max-width: 440px; justify-self: center;" alt="Releases of laravel-twitch" />
+</p>
+
+</details>
 
 [pipeline-main-badge]: https://gitlab.com/zairakai/php-packages/laravel-twitch/badges/main/pipeline.svg?ignore_skipped=true&key_text=Main
 [pipeline-main-link]: https://gitlab.com/zairakai/php-packages/laravel-twitch/commits/main
@@ -91,4 +101,3 @@ make quality   # Pint, PHPStan, Rector, PHPInsights, Markdownlint, ShellCheck
 [ecosystem]: https://gitlab.com/zairakai
 [docs]: https://laravel-twitch-8a8c1e.gitlab.io
 [docs-badge]: https://img.shields.io/badge/docs-online-blue
-[stats-card]: https://gitlab.com/zairakai/gitlab-profile/-/raw/main/assets/projects/laravel-twitch.svg

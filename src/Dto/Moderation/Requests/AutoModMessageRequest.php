@@ -12,7 +12,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * A single message to check against AutoMod.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#check-automod-status
+ * @see https://dev.twitch.tv/docs/api/reference/moderation#check-automod-status
  */
 #[MapInputName(SnakeCaseMapper::class)]
 #[MapOutputName(SnakeCaseMapper::class)]

@@ -10,7 +10,7 @@ namespace Zairakai\LaravelTwitch\Services\Concerns;
  * Extensions are interactive overlays and panels that enhance the Twitch viewer experience.
  * Note: Most of these endpoints require an Extension Client ID and JWT signed with the extension secret.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-extension-configuration-segment
+ * @see https://dev.twitch.tv/docs/api/reference/extensions#get-extension-configuration-segment
  */
 trait HasExtensionsMethods
 {
@@ -25,7 +25,7 @@ trait HasExtensionsMethods
      */
     public function createExtensionSecret(string $extensionId, int $delay = 300): array
     {
-        return $this->makeRequest('POST', '/extensions/jwt/secrets', [
+        return $this->makeQueryRequest('POST', '/extensions/jwt/secrets', [
             'extension_id' => $extensionId,
             'delay'        => $delay,
         ]);
@@ -179,8 +179,9 @@ trait HasExtensionsMethods
         string $extensionVersion,
         string $text,
     ): void {
-        $this->makeRequest('POST', '/extensions/chat', [
-            'broadcaster_id'    => $broadcasterId,
+        $this->makeQueryAndBodyRequest('POST', '/extensions/chat', [
+            'broadcaster_id' => $broadcasterId,
+        ], [
             'extension_id'      => $extensionId,
             'extension_version' => $extensionVersion,
             'text'              => $text,
@@ -280,8 +281,9 @@ trait HasExtensionsMethods
         string $extensionVersion,
         string $requiredConfiguration,
     ): void {
-        $this->makeRequest('PUT', '/extensions/required_configuration', [
-            'broadcaster_id'         => $broadcasterId,
+        $this->makeQueryAndBodyRequest('PUT', '/extensions/required_configuration', [
+            'broadcaster_id' => $broadcasterId,
+        ], [
             'extension_id'           => $extensionId,
             'extension_version'      => $extensionVersion,
             'required_configuration' => $requiredConfiguration,

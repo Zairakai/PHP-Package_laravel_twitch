@@ -16,11 +16,13 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelcharity_campaignstart
+ * @see https://dev.twitch.tv/docs/eventsub/reference/charity#channel-charity-campaign-start
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelCharityCampaignStartEvent extends TwitchData implements EventSubEvent
 {
+    use ReadsCharityBroadcaster;
+
     public function __construct(
         public string $id,
         public string $broadcasterId,

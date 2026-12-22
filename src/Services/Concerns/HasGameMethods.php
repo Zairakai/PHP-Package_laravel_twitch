@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 /**
  * Twitch Games & Categories API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-games
+ * @see https://dev.twitch.tv/docs/api/reference/games#get-games
  */
 trait HasGameMethods
 {

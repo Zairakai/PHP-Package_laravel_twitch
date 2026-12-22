@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch chat badge set.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-chat-badges
+ * @see https://dev.twitch.tv/docs/api/reference/chat#get-channel-chat-badges
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Badge extends TwitchData

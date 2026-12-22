@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the result of checking whether a user subscribes to a channel.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#check-user-subscription
+ * @see https://dev.twitch.tv/docs/api/reference/subscriptions#check-user-subscription
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class SubscriptionCheck extends TwitchData
@@ -52,5 +52,10 @@ class SubscriptionCheck extends TwitchData
          * @var string|null Gifter display name (if gifted)
          */
         public ?string $gifterName = null,
+
+        /**
+         * @var bool Whether the subscription is in a free trial
+         */
+        public bool $isFreeTrial = false,
     ) {}
 }

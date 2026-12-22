@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents an outcome option in a Twitch prediction.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-predictions
+ * @see https://dev.twitch.tv/docs/api/reference/predictions#get-predictions
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Outcome extends TwitchData

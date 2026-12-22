@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents a Twitch team.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-teams
+ * @see https://dev.twitch.tv/docs/api/reference/teams#get-teams
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Team extends TwitchData

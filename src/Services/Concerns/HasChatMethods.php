@@ -21,7 +21,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
  *
  * Requires user access token with appropriate chat scopes.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#send-chat-message
+ * @see https://dev.twitch.tv/docs/api/reference/chat#send-chat-message
  */
 trait HasChatMethods
 {
@@ -482,7 +482,7 @@ trait HasChatMethods
         string $toBroadcasterId,
         string $moderatorId,
     ): void {
-        $this->makeRequest('POST', '/chat/shoutouts', [
+        $this->makeQueryRequest('POST', '/chat/shoutouts', [
             'from_broadcaster_id' => $fromBroadcasterId,
             'to_broadcaster_id'   => $toBroadcasterId,
             'moderator_id'        => $moderatorId,
@@ -522,10 +522,10 @@ trait HasChatMethods
         /** @var array<string, mixed> $requestData */
         $requestData = array_filter($updateChatSettingsRequest->toArray(), static fn (mixed $v): bool => null !== $v);
 
-        $raw = $this->makeRequest('PATCH', '/chat/settings', array_merge([
+        $raw = $this->makeQueryAndBodyRequest('PATCH', '/chat/settings', [
             'broadcaster_id' => $broadcasterId,
             'moderator_id'   => $moderatorId,
-        ], $requestData));
+        ], $requestData);
 
         /** @var array<int, array<string, mixed>> $items */
         $items = $raw['data'];

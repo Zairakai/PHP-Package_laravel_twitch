@@ -39,6 +39,11 @@ class ChatNotificationResub extends TwitchData
          */
         public ?string $subPlan = null,
         public ?bool $isPrime = null,
+
+        /**
+         * @var bool Whether the subscription is in a free trial
+         */
+        public bool $isFreeTrial = false,
     ) {}
 
     /**

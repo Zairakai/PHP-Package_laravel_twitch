@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents Twitch channel information.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-channel-information
+ * @see https://dev.twitch.tv/docs/api/reference/channels#get-channel-information
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class Channel extends TwitchData

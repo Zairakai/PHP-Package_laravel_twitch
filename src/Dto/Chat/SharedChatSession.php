@@ -14,7 +14,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents an active shared chat session.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-shared-chat-session
+ * @see https://dev.twitch.tv/docs/api/reference/chat#get-shared-chat-session
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class SharedChatSession extends TwitchData

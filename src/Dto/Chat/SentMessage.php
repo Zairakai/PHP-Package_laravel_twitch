@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
 /**
  * Represents the result of sending a chat message.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#send-chat-message
+ * @see https://dev.twitch.tv/docs/api/reference/chat#send-chat-message
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class SentMessage extends TwitchData

@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * All fields are optional - send only the ones you want to change.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#update-channel-stream-schedule-segment
+ * @see https://dev.twitch.tv/docs/api/reference/schedule#update-channel-stream-schedule-segment
  */
 #[MapOutputName(SnakeCaseMapper::class)]
 class UpdateScheduleSegmentRequest extends TwitchData

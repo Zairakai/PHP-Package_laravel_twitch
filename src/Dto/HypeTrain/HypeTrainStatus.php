@@ -12,7 +12,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  * Represents the status of a broadcaster's Hype Train, as returned by
  * Get Hype Train Status.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-hype-train-status
+ * @see https://dev.twitch.tv/docs/api/reference/hype-train#get-hype-train-status
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class HypeTrainStatus extends TwitchData

@@ -11,7 +11,7 @@ use Zairakai\LaravelTwitch\Dto\PaginatedResult;
 /**
  * Twitch Charity Campaign API methods.
  *
- * @see https://dev.twitch.tv/docs/api/reference/#get-charity-campaign
+ * @see https://dev.twitch.tv/docs/api/reference/charity#get-charity-campaign
  */
 trait HasCharityMethods
 {

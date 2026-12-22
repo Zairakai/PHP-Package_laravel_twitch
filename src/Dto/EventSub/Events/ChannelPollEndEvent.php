@@ -18,7 +18,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelpollend
+ * @see https://dev.twitch.tv/docs/eventsub/reference/poll#channel-poll-end
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelPollEndEvent extends TwitchData implements EventSubEvent

@@ -13,7 +13,7 @@ use Zairakai\LaravelTwitch\Dto\TwitchData;
  *
  * Fields generated from the official example payload on 2026-08-09.
  *
- * @see https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types/#channelwarningacknowledge
+ * @see https://dev.twitch.tv/docs/eventsub/reference/channel-moderation#channel-warning-acknowledge
  */
 #[MapInputName(SnakeCaseMapper::class)]
 class ChannelWarningAcknowledgeEvent extends TwitchData implements EventSubEvent
