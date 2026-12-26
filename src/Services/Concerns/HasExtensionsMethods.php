@@ -19,7 +19,9 @@ trait HasExtensionsMethods
      *
      * Requires: signed JWT from an Extension
      *
-     * @param int $delay Seconds before the previous secret expires (300-900)
+     * The existing secrets keep working until 65 minutes after the `active_at` of the new one.
+     *
+     * @param int $delay Seconds before the new secret becomes active (300 at least)
      *
      * @return array<string, mixed>
      */
@@ -149,6 +151,8 @@ trait HasExtensionsMethods
      *
      * Requires: app access token
      *
+     * @param string|null $extensionVersion If set, it must be the version that is currently released
+     *
      * @return array<string, mixed>
      */
     public function getReleasedExtension(string $extensionId, ?string $extensionVersion = null): array
@@ -194,7 +198,7 @@ trait HasExtensionsMethods
      * Requires: signed JWT from an Extension, given with setAccessToken(): it carries the extension and the rights.
      *
      * @param string        $extensionId       Not sent (the JWT names the extension): kept so that existing calls still compile
-     * @param array<string> $targets           broadcast, global, or whisper-<user ID>
+     * @param array<string> $targets           broadcast, global, or whisper-<opaque user ID>
      * @param bool|null     $isGlobalBroadcast true: to every channel with the extension (the broadcaster is then not sent)
      */
     public function sendExtensionPubSubMessage(
@@ -231,10 +235,12 @@ trait HasExtensionsMethods
      *
      * Requires: signed JWT from an Extension
      *
+     * Each call replaces the whole segment.
+     *
      * @param string      $extensionId   Extension client ID
      * @param string      $segment       global, broadcaster, or developer
      * @param string|null $broadcasterId Required for broadcaster/developer segments
-     * @param string|null $content       Serialized JSON string (max 5KB)
+     * @param string|null $content       Serialized JSON string (max 5KB): empty when omitted
      * @param string|null $version       Configuration version for optimistic locking
      */
     public function setExtensionConfigurationSegment(
